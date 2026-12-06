@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, embedded systems, and EE jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-4580-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-3656-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-393-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-4585-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-3659-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-395-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,9 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **KION Group** | Electrical Foreman 1 | Grand Rapids, MI, United States | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0092338?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts,... | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **KION Group** | Electrical Foreman 1 | Grand Rapids, MI, United States | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0092338?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Rockwell Automation** | Intern, Electrical Engineering | Chelmsford, Massachusetts,... | 37m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Parsons** | Engineering Technician II | AL (Field Location), R184739 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R184739?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Parsons** | Electronics Technician (CAT 6 Experience Required) - 100 Percent Travel Required | TX (Field Location), R187086 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R187086?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Parsons** | Electrical Engineer – Engagement Systems | VA, Dahlgren, R187024 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R187024?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -144,8 +144,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Rocket Lab** | Ground Systems Engineer II - Fluids | Wallops Island, VA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-rocketlab-8225808003?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Apptronik** | Robotics Engineer - Actuation | Austin, TX | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-apptronik-6281148004?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Apple** | Accessories Product Design Engineer, Beats | San Jose | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200697406?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Onto Innovation** | Mechanical Engineer 2 | Wilmington-MA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-onto-onto-careers-R-6828?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Onto Innovation** | Mechanical Engineer 3 | Wilmington-MA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-onto-onto-careers-R-6776?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Onto Innovation** | Mechanical Engineer 2 | Wilmington-MA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-onto-onto-careers-R-6828?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Occidental Petroleum** | Electrical Engineer | Midland, Texas | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oxy-corporate-JR111590?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Danaher** | Manufacturing/Process Engineering Technician | Miami, Florida, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322097?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **GlobalFoundries** | Technology Development Engineer, Ultra-Low Power (ULP) CMOS (2026 New College Graduate) | USA - New York - Malta | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2502492?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -158,13 +158,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Broadcom** | Design Engineer | USA-Colorado-Fort Collins | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-broadcom-external-career-R028146?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Broadcom** | Brocade SAN Engineer | OH Location | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-broadcom-external-career-R027943?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Aerospace Corporation** | Analog Circuit Electrical Engineer | El Segundo, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017393?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Aerospace Corporation** | Structural Dynamics Engineer | El Segundo, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R014804?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Aerospace Corporation** | Space Vehicle Engineer | El Segundo, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017394?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Aerospace Corporation** | Power Systems Engineer | El Segundo, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017392?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Rolls-Royce** | Performance Specialist Engineer | Indianapolis | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-rollsroyce-professional-JR6152510?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Astreya** | Data Center Technician II | Remote, CO | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astreya-life-at-astreya-opportunities-R0018664?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Astreya** | Data Center Technician II | Remote, CO | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astreya-life-at-astreya-opportunities-R0018561?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Axiom Space** | Mission Operations Engineer - EVA | Houston | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-axiomspace-external-career-site-JR100873?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Axiom Space** | Mission Operations Engineer – Guidance, Navigation and Controls | Houston | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-axiomspace-external-career-site-JR100872?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **RTX** | Mechanical Engineer II, Harness & Interconnect | AZ-TUCSON-M10 | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892383?s=gh-new-grad-hardware-engineering-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -266,9 +266,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **OpenAI** | Firmware Engineer, Robotics | San Francisco | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-3f99bfef-5b1a-48ea-aed0-2dbd57b12722?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Zoox** | Contract Student Worker  – Firmware Engineer (FW Core System Services) | Foster City, CA | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-zoox-54be0f19-9a45-466d-89bc-bc72dd3f9d68?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **OpenAI** | RTL Design Engineer, Networking / NoC | San Francisco | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-openai-ead83ff6-7a58-43dd-b7da-b85e7ddd679c?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Ambarella** | ASIC Design Engineer Intern | Headquarters | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ambarella-ambarella-JR100357?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Draper** | Analog ASIC Design Intern (Summer 2027) | Cambridge, MA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-draper-draper-careers-JR003085?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Danaher** | Firmware Engineer Co-op | Indianapolis, Indiana, United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1321509?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Ambarella** | ASIC Design Engineer Intern | Headquarters | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ambarella-ambarella-JR100357?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **HPE (University)** | ASIC Intern | Roseville, California, United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214020?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **HPE (University)** | ASIC Engineering Intern | Durham, North Carolina, United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214234?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Anduril** | Associate Mechanical Engineer, Actuators | Costa Mesa, California, United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5286571007?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -497,6 +497,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Moog** | Quality Engineer | Orrville, OH | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21701?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Trane Technologies** | Supplier Quality Engineer | Grand Rapids, Michigan | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-19895?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Becton Dickinson** | Quality Engineer | USA NE - Columbus | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bdx-external-career-site-usa-R-554210?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **AMETEK** | Westerly Quality Engineer (Compliance) RI 02891 | Westerly, US | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-ametek-1407553700?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Anduril** | Product Quality Engineer - Barracuda | Santa Ana, California, United... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5271320007?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Rocket Lab** | Quality Engineer II | Pasadena, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-rocketlab-8221883003?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Rocket Lab** | Quality Engineer I | Pasadena, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-rocketlab-8221916003?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -528,8 +529,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AeroVironment** | Supplier Quality Engineer III | Simi Valley, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-avav-avav-9468?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Jabil** | Manufacturing Quality Engineer | Claremont, NH | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2463588?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **John Deere** | Factory Quality Engineer | EAST MOLINE, IL,Illinois,United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-johndeere-137484551501?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Allegion** | Quality Engineer | Cincinnati, OH | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allegion-careers-JR38345?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Bose** | Customer Quality Engineer Co-op | US, MI - Bloomfield Hills | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29223?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Allegion** | Quality Engineer | Cincinnati, OH | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-allegion-careers-JR38345?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Shield AI** | Mechanical Engineer I, Hardware Test - 6301 | Seattle, WA, US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-shield-8e4c450e-a3f3-413c-94af-f91478519530?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **CFS Energy** | Quality Engineer | Somerville, MA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-cfsenergy-21dbcd7e-4011-45c2-9eae-0f724fd8079b?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **AMD** | Customer Quality Engineer | Secaucus, NJ, United States | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-97838?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -537,6 +538,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Hardware Test Automation Engineer, Satellites (Starlink) | Redmond, WA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8945159002?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Graco** | Quality Engineering Co-op | Rogers, Minnesota, USA | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023573?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **ASML** | Internship - Supplier Quality Engineer | Wilton, CT, USA | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357508?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **AMETEK** | Bridgeport Quality Engineer CT 06610 0156 | Bridgeport, US | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-ametek-1402840800?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Machina Labs** | Quality Engineer - Aerospace & Defense | Chatsworth, CA | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-MachinaLabs-c66b2a99-ca8e-4f39-a1ec-312a36d2ad23?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Persona AI** | Quality Engineer | Houston, TX | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-persona.ai-d0cab169-0644-49a3-9480-253547eec565?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Lambda** | Hardware Quality Engineer | San Jose | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-lambda-9644bc3d-966a-4a5e-85ef-3afbe080a7a6?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -553,8 +555,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AMD** | Switch Quality Engineer | Santa Clara, CA, United States | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amd-96101?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Bosch Group** | Quality Engineering Intern / Co-op - Spring 2027 | Florence, KY | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-BoschGroup-744000158818709?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Accenture Federal Services** | Quality Engineer | San Antonio, TX | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-accenturefederalservices-4712004006?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Rocket Lab** | Quality Engineering Intern Spring 2027 | Long Beach, CA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-rocketlab-8042031003?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Cerebras Systems** | Power Manufacturing Test Development Engineer | Sunnyvale, CA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-cerebras-146bea1f-9442-4c9b-8ec1-cb3c8abc84ba?s=gh-new-grad-hardware-engineering-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -641,7 +641,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 4580 current opportunities from 393 companies**
+**🎯 4585 current opportunities from 395 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
