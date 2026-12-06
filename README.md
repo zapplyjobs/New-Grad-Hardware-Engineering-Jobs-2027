@@ -65,12 +65,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Amentum** | Electrical Engineer | VA-Springfield | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177232?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Amentum** | RF Engineer | VA-Springfield | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177231?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **KLA** | Regional Applications Development Engineer | Austin, TX | 53m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2639349?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **KLA** | Applications Development Engineer | Milpitas, CA | 53m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2636928?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Anduril** | Micro-electronics Technician - Weekend Shift | Hudson, New Hampshire, United... | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5318019007?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Anduril** | Micro-electronics Technician | Hudson, New Hampshire, United... | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5318018007?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Amentum** | Electrical Engineer | VA-Springfield | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177232?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Amentum** | RF Engineer | VA-Springfield | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177231?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **KLA** | Regional Applications Development Engineer | Austin, TX | 59m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2639349?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **KLA** | Applications Development Engineer | Milpitas, CA | 59m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2636928?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Anduril** | Micro-electronics Technician - Weekend Shift | Hudson, New Hampshire, United... | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5318019007?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Anduril** | Micro-electronics Technician | Hudson, New Hampshire, United... | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5318018007?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **SpaceX** | Automation & Controls Engineer, Starship Launch Pad | Cape Canaveral, FL | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-spacex-8958788002?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Lockheed Martin** | Reliability Engineer | Orlando, FL | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996476604300?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **ASML** | Internship - Mechatronics Engineer | Wilton, CT, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356845?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -476,7 +476,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Magna** | Supplier Quality Engineer | Mesa, Arizona, US | 12m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00272345?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Magna** | Supplier Quality Engineer | Mesa, Arizona, US | 18m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-magna-magna-R00272345?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **RTX** | Program Supplier Quality Engineer II | AZ-TUCSON | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893351?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Moog** | Intern, Quality Engineering | Torrance, CA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-19822?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **AeroVironment** | Supplier Quality Engineer | Albuquerque, NM | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-avav-avav-9315?s=gh-new-grad-hardware-engineering-jobs-2027) |
