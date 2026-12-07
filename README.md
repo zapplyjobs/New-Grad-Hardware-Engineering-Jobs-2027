@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Cadence** | DFT Design Engineer | AUSTIN | 57m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cadence-external-careers-R55131?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Cadence** | DFT Design Engineer | AUSTIN | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cadence-external-careers-R55131?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Northrop Grumman** | Electrical Engineer - New Technologies | United States-Georgia-Warner Robins | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10252990?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Microsoft** | Research Intern | United States | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200050324?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -463,7 +463,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Jabil** | Cloud Test Development Engineer | Florence, KY | 57m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2458759?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Jabil** | Cloud Test Development Engineer | Florence, KY | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2458759?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Impulse Space** | Supplier Quality Engineer | Redondo Beach, California | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/pinpoint-impulsespace-459064?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **American Rare Earths** | Quality Engineer | Stillwater, OK | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-usare-eb8a47fc-c8d4-4c1c-9b73-3e4806e98970?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Google** | Product Quality Engineer, Google Cloud | United States | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-138353834442269382?s=gh-new-grad-hardware-engineering-jobs-2027) |
