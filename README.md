@@ -65,10 +65,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Johnson Controls** | Engineering Technician | Burlington-Massachusetts-United... | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30287145?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **CACI** | Electrical Mechanical Technician | Danbury, CT, US | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335768?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Johnson Controls** | Engineering Technician | Burlington-Massachusetts-United... | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30287145?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **CACI** | Electrical Mechanical Technician | Danbury, CT, US | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335768?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Boeing** | Experienced Design and Analysis Engineer (Electrical Systems Design) | USA - Hazelwood, MO | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528933?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **GlobalFoundries** | Design Application Engineer (2027 New College Grad) | USA - California - Santa Clara | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604190?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Anduril** | Manufacturing / NPI Technician | Santa Ana, California, United... | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5317396007?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Parsons** | Chemical Process Engineer | TN, Kingsport, R183046 | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-parsons-search-R183046?s=gh-new-grad-hardware-engineering-jobs-2027) |
