@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Baker Hughes** | Services Specialist - Project Management | Jw, ID | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R169980?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Boeing** | Experienced Design and Analysis Engineer (Electrical Systems Design) | USA - Hazelwood, MO | 44m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528933?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Baker Hughes** | Services Specialist - Project Management | Jw, ID | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bakerhughes-bakerhughes-R169980?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Boeing** | Experienced Design and Analysis Engineer (Electrical Systems Design) | USA - Hazelwood, MO | 52m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528933?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **ABB** | Project Manager, Automotive Robotics | USA, MI, Auburn Hills | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051804?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Microsoft** | Research Intern | United States | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200050324?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **GlobalFoundries** | Design Application Engineer (2027 New College Grad) | USA - California - Santa Clara | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604190?s=gh-new-grad-hardware-engineering-jobs-2027) |
