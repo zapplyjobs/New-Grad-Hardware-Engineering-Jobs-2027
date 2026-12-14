@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | Hardware Engineering Program Manager (HW EPM) | Cupertino | 44m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200699387?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Apple** | Hardware Engineering Program Manager (HW EPM) | Cupertino | 50m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200699387?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **APEX Analytix** | Robotic Process Automation Developer Intern (Summer 2027) | Greensboro, NC | First seen 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-apexanalytix-careers-40e4727d-e132-4de0-89ba-b4fdbd5860a7?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Lunar Outpost** | Robotics Engineering Intern - Summer 2027 | Golden, Colorado | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-391?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Lunar Outpost** | Business Development Engineering Intern - Summer 2027 | Golden, Colorado | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-397?s=gh-new-grad-hardware-engineering-jobs-2027) |
