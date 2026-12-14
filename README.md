@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CACI** | Mechanical Designer | Danbury, CT, US | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335980?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **CACI** | Mechanical Designer | Danbury, CT, US | 13m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335980?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269887?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Microsoft** | Data Center Technician | United States | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070481?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Apple** | Hardware Engineering Program Manager (HW EPM) | Cupertino | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200699387?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -75,7 +75,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Canyon AeroConnect** | Electrical Engineering Intern | Prescott, Arizona | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-165?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Canyon AeroConnect** | Mechanical Engineering Intern | Prescott, Arizona | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-canyonaeroconnect-179?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Illinois Tool Works** | PCBA Team Lead | Appleton, Wisconsin | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/phenom-illinois-tool-works-JR11459?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Lockheed Martin** | Systems Engineering Intern | Sunnyvale, CA | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477855362?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Persona AI** | Engineer I, Perception | Houston, TX | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-persona.ai-7f823766-f874-4406-b2a4-86bb79d34bf6?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359936?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Applied Materials** | 2027 Process Support Engineer, New College Grad - Bachelor's or Master's (Multiple Locations!) | BoiseID | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amat-external-R2632289?s=gh-new-grad-hardware-engineering-jobs-2027) |
