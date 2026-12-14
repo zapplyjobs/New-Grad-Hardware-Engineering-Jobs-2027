@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | 31m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269887?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | 42m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R269887?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Microsoft** | Data Center Technician | United States | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070481?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Apple** | Hardware Engineering Program Manager (HW EPM) | Cupertino | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200699387?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **APEX Analytix** | Robotic Process Automation Developer Intern (Summer 2027) | Greensboro, NC | First seen 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-apexanalytix-careers-40e4727d-e132-4de0-89ba-b4fdbd5860a7?s=gh-new-grad-hardware-engineering-jobs-2027) |
