@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX, USA | 33m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359936?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **ASML** | Internship- CS DUV Field Service Engineer | Austin, TX, USA | 37m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359936?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Microsoft** | Data Center Technician | United States | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070481?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Apple** | Hardware Engineering Program Manager (HW EPM) | Cupertino | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200699387?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **APEX Analytix** | Robotic Process Automation Developer Intern (Summer 2027) | Greensboro, NC | First seen 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-apexanalytix-careers-40e4727d-e132-4de0-89ba-b4fdbd5860a7?s=gh-new-grad-hardware-engineering-jobs-2027) |
