@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Lockheed Martin** | Design Engineer Asc - Early Career | Fort Worth, TX | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478040131?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Lockheed Martin** | Design Engineer Asc - Early Career | Fort Worth, TX | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478040078?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Lockheed Martin** | Design Engineer Asc - Early Career | Fort Worth, TX | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478040131?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Lockheed Martin** | Design Engineer Asc - Early Career | Fort Worth, TX | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478040078?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **GlobalFoundries** | Sr Process Integration Engineer (2027 New College Graduate) | USA - Vermont - Essex Junction | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604916?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Micron Technology** | Intern - TSE KEG Engineer | Boise, ID - Main Site | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-micron-external-JR119358?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Amentum** | Electronics Technician Maintenance I | WA-Oak Harbor | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0178451?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -176,8 +176,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **ABB** | R&D Associate Engineer - Power Electronics | Richmond, Virginia, United... | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00050116?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Apple** | SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager | Cupertino | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200700635?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **ABB** | R&D Associate Engineer - Power Electronics | Richmond, Virginia, United... | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00050116?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Apple** | SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager | Cupertino | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200700635?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Boeing** | Mission Operations Engineer (Entry-Level or Associate) - Millennium Space Systems | USA - El Segundo, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026531340?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Boeing** | ASIC / FPGA Digital Design Engineer – (Associate or Experienced) | El Segundo, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026522706?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Boeing** | ASIC / FPGA Design Verification Engineer - (Associate or Experienced) | El Segundo, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026522711?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -262,7 +262,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Castelion** | Junior Avionics Test Engineer | Torrance, CA | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-castelioncorporation-4557418009?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Castelion** | Junior Avionics Test Engineer | Torrance, CA | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-castelioncorporation-4557418009?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **AMCA** | Electrical Design Engineer I | El Segundo, CA | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-amca-ccfc6317-5e7b-48c9-a378-6bf79370d093?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Crane Co.** | Test Engineering Intern (Electrical Test) | Burbank, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **KBR** | Graduate Electrical Power Engineer | Houston, Texas | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132545?s=gh-new-grad-hardware-engineering-jobs-2027) |
