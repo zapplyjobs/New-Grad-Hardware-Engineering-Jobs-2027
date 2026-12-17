@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Stanley Black & Decker** | Shipping & Receiving Engineering Technician | Valley City, OH, United States | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000054657?s=gh-new-grad-hardware-engineering-jobs-2027) |
-| **Analog Devices** | Mechanical Engineering Intern | US, MA, Chelmsford, Elizabeth | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R267571?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Stanley Black & Decker** | Shipping & Receiving Engineering Technician | Valley City, OH, United States | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000054657?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Analog Devices** | Mechanical Engineering Intern | US, MA, Chelmsford, Elizabeth | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-analogdevices-external-R267571?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Lockheed Martin** | Design Engineer Asc - Early Career | Fort Worth, TX | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478040131?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Lockheed Martin** | Design Engineer Asc - Early Career | Fort Worth, TX | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478040078?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Micron Technology** | Intern - TSE KEG Engineer | Boise, ID - Main Site | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-micron-external-JR119358?s=gh-new-grad-hardware-engineering-jobs-2027) |
@@ -263,7 +263,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Castelion** | Junior Avionics Test Engineer | Torrance, CA | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-castelioncorporation-4557418009?s=gh-new-grad-hardware-engineering-jobs-2027) |
+| **Castelion** | Junior Avionics Test Engineer | Torrance, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-castelioncorporation-4557418009?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **AMCA** | Electrical Design Engineer I | El Segundo, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-amca-ccfc6317-5e7b-48c9-a378-6bf79370d093?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **KBR** | Graduate Electrical Power Engineer | Houston, Texas | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kbr-kbr-careers-R2132545?s=gh-new-grad-hardware-engineering-jobs-2027) |
 | **Crane Co.** | Test Engineering Intern (Electrical Test) | Burbank, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012?s=gh-new-grad-hardware-engineering-jobs-2027) |
