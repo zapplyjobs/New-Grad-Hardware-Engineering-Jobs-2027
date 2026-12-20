@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-2252-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-1973-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-296-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-2242-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-1964-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-297-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -81,7 +81,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Verkada** | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/verkada/jobs/5326620007?utm_source=zapply) |
 | **Micron Technology** | Intern - Product Applications Engineer | Boise, ID - Main Site | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---Product-Applications-Engineer_JR121170?utm_source=zapply) |
 | **Lucid Motors** | AME Intern - Powertrain | Phoenix, AZ | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007&utm_source=zapply) |
-| **Relativity Space** | Avionics Test Automation Engineer I | Long Beach, California, United... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/relativity/jobs/8991945002?gh_jid=8991945002&utm_source=zapply) |
+| **Relativity Space** | Avionics Test Automation Engineer I | Long Beach, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/relativity/jobs/8991945002?gh_jid=8991945002&utm_source=zapply) |
 | **Marmon Holdings** | Product Development Engineering Intern | Shelburne, VT | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Shelburne-VT/Developmental-Engineering-Intern_JR0000047426?utm_source=zapply) |
 | **Invenergy** | Intern, Data Engineering (Operations Engineering) | Chicago, IL | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=zapply) |
 | **Boeing** | Entry Level Design and Analysis Engineer (Support Equipt Design - Elect) | USA - Saint Charles, MO | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Entry-Level-Design-and-Analysis-Engineer--Support-Equipt-Design---Elect-_JR2026518227-1?utm_source=zapply) |
@@ -136,7 +136,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Teledyne** | Engineering Technician | Huntsville, AL | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Engineering-Technician_REQ38756?utm_source=zapply) |
 | **Caterpillar** | Assembly & Test Specialist - 2nd and 3rd Shifts - East Peoria Bldg KK - Supplemental | East Peoria, Illinois | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Assembly---Test-Specialist---2nd-and-3rd-Shifts---East-Peoria-Bldg-KK---Supplemental_R0000410239?utm_source=zapply) |
 | **KLA** | Product Development Engineering intern | Milpitas, CA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1?utm_source=zapply) |
-| **Carrier Global** | Sales Estimator - Automated Logic | CAI26: ALC - Chicago, 2400... | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAI26-ALC---Chicago-2400-Ogden-Avenue-Lisle-IL-60532-USA/Sales-Estimator---Automated-Logic_30222554?utm_source=zapply) |
 | **KION Group** | Controls Engineer (New Graduate/Early Career) | Grand Rapids MI United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1?utm_source=zapply) |
 | **Trinzic** | Junior, Mid-Level, and Senior Level Radar Signals Processing Engineer | Beavercreek Township, Ohio | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Township-Ohio/Mid-Senior-Level-Radar-Signals-Processing-Engineer_R2125753-1?utm_source=zapply) |
 | **AeroVironment** | Electrical Engineering Intern | San Luis Obispo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639?utm_source=zapply) |
@@ -165,6 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **WSP** | Substation Engineering Intern | Lakewood, CO, United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26837?utm_source=zapply) |
 | **BAE Systems** | Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Summer/Fall 2027 | Cedar Rapids, Iowa | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130509BR/Operations-Engineering-Industrial-Mechanical-Electrical-Co-op-Summer-Fall-2027?utm_source=zapply) |
 | **Cowboy Space** | Intern, Launch & Satellite 2027 | Kent, Washington | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad?utm_source=zapply) |
+| **AMCA** | Intern, Mechanical Engineering | El Segundo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Amca/226aaadd-420d-4a8b-a251-2e8d4e6499cb?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -380,7 +380,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **Jabil** | Quality Engineer I - Jabil Defense and Aerospace | St. Petersburg/Tampa, FL | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Quality-Engineer-I---Jabil-Defense-and-Aerospace_J2475055?utm_source=zapply) |
 | **CoBot** | Mechanical Engineer Intern, Design & Validation | Santa Clara | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a?utm_source=zapply) |
-| **NVIDIA** | Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027 | US, CA, Santa Clara | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1?utm_source=zapply) |
 | **Amentum** | Quality Assurance Representative, Avionics (FW) -  NAWDC GT | NV-Fallon | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-NV-Fallon/Quality-Assurance-Representative--Avionics--FW-----NAWDC-GT_R0177148?utm_source=zapply) |
 | **Intel** | Electrical Validation Intern | US, Oregon, Hillsboro | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Electrical-Validation-Intern_JR0287287?utm_source=zapply) |
 | **Shield AI** | 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426 | Seattle, WA, US | 2026-10-13 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b?utm_source=zapply) |
@@ -473,7 +472,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2252 current opportunities from 296 companies**
+**🎯 2242 current opportunities from 297 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
