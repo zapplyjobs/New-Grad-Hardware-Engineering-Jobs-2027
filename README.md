@@ -16,8 +16,8 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-2185-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-1913-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-2189-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-1916-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
   <img src="https://img.shields.io/badge/Companies-296-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Ground Systems Integration Engineer (Experienced or Senior Level) | USA - Berkeley, MO | 55m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Ground-Systems-Integration-Engineer--Experienced-or-Senior-Level-_JR2026523964-2?utm_source=zapply) |
+| **Boeing** | Ground Systems Integration Engineer (Experienced or Senior Level) | USA - Berkeley, MO | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Ground-Systems-Integration-Engineer--Experienced-or-Senior-Level-_JR2026523964-2?utm_source=zapply) |
+| **Intel** | Dir Foundry Business Development | Oregon Hillsboro | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Dir-Foundry-Business-Development_JR0287068?utm_source=zapply) |
 | **Micron Technology** | New College Grad - Equipment Engineer | Manassas, VA -  Fab 6 | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer_JR119830?utm_source=zapply) |
 | **Marvell** | Design for Test Intern, BS - Summer 2027 | Morrisville, NC | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511?utm_source=zapply) |
 | **Marvell** | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1?utm_source=zapply) |
@@ -153,6 +154,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Johnson Controls** | Mechanical Engineering Intern | Marinette-Wisconsin-United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Marinette-Wisconsin-United-States-of-America/Mechanical-Engineering-Intern_WD30287910?utm_source=zapply) |
 | **Amentum** | Electronics Technician Maintenance I | WA-Oak Harbor | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-WA-Oak-Harbor/Electronics-Technician-Maintenance-I_R0178451?utm_source=zapply) |
 | **Fresenius Medical Care** | Product Development Engineer I | Ogden, UT, USA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Ogden-UT-USA/Product-Development-Engineer-I_R0275211?utm_source=zapply) |
+| **NREL** | Graduate Intern- Mining Vehicle Analysis and Grid Integration | Site | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Remote-Site/Graduate-Intern--Mining-Vehicle-Analysis-and-Grid-Integration_R14666?utm_source=zapply) |
 | **Motorola Solutions** | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area, More... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71547?utm_source=zapply) |
 | **Motorola Solutions** | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area, More... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71548?utm_source=zapply) |
 | **Entrust** | Mechanical Engineering Co-Op | MN | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/United-States---Shakopee-MN-GHQ/Mechanical-Engineering-Co-Op_R004415?utm_source=zapply) |
@@ -163,8 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Zebra** | 2027 Summer Internship (US) - Electrical Engineer | Holtsville, New York | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628?utm_source=zapply) |
 | **Analog Devices** | Designer, PCB Layout Engineering | US, MA, Wilmington | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Designer--PCB-Layout-Engineering_R269963?utm_source=zapply) |
 | **Caterpillar** | Battery Systems & Controls Engineering Specialist | Mossville, Illinois | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mossville-Illinois/Battery-Control-Systems-Engineering-Specialist_R0000401851?utm_source=zapply) |
-| **Caterpillar** | Design Engineering Specialist - Large Advanced Technology Motors and Generators | Mossville Illinois | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mossville-Illinois/Design-Engineering-Specialist---Large-IPM-Motors-and-Generators_R0000396737?utm_source=zapply) |
-| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100356-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential** | Berkeley, MO | 55m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330?utm_source=zapply) |
+| **Boeing** | Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential** | Berkeley, MO | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330?utm_source=zapply) |
 | **Boeing** | Associate or Mid-Level Guidance Nav & Control Engineer (Navigation Sys/Inertial Sensor) | USA - El Segundo, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Associate-or-Mid-Level-Guidance-Nav---Control-Engineer--Navigation-Sys-Inertial-Sensor-_JR2026512041-1?utm_source=zapply) |
 | **Boeing** | Associate or Experienced Fatigue & Fracture Analysis Engineer | Berkeley, MO | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-or-Experienced-Fatigue---Fracture-Analysis-Engineer_JR2026523733?utm_source=zapply) |
 | **Caterpillar** | Associate Condition Monitoring Advisor | Houston, Texas | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Houston-Texas/Associate-Condition-Monitoring-Advisor_R0000410186-1?utm_source=zapply) |
@@ -190,6 +190,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Micron** | New College Grad - ASIC Gen-AI Data Scientist | San Jose, California, United... | First seen 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.eightfold.ai/careers/job/46029047?utm_source=zapply) |
 | **RTX** | FPGA/ Digital Design Engineer I - Onsite | MA-MARLBOROUGH-MA1 | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/FPGA--Digital-Design-Engineer-I---Onsite_01879340?utm_source=zapply) |
 | **NVIDIA** | ASIC Verification Engineer - New College Grad 2027 | TX Austin | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-TX-Austin/ASIC-Verification-Engineer---New-College-Grad-2027_JR2026343?utm_source=zapply) |
+| **AMETEK** | San Diego FPGA Engineering Intern CA 92121 | San Diego, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?utm_source=zapply) |
 | **Lockheed Martin** | Electronics Engineering Associate Manager | King of Prussia, PA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478408896?utm_source=zapply) |
 | **GE Healthcare** | FPGA Designer | NY06 | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/NY06-01-Niskayuna-GRC/FPGA-Designer_R4050519-1?utm_source=zapply) |
 | **Apple** | SoC DRAM Memory Subsystem Validation Engineering Program Manager | Cupertino | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200698517/soc-dram-memory-subsystem-validation-engineering-program-manager?utm_source=zapply) |
@@ -469,7 +470,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2185 current opportunities from 296 companies**
+**🎯 2189 current opportunities from 296 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
