@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-2210-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-2209-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
   <img src="https://img.shields.io/badge/Hardware%20Engineer-1935-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-294-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-295-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -66,6 +66,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Boeing** | Ground Systems Integration Engineer (Experienced or Senior Level) | USA - Berkeley, MO | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Ground-Systems-Integration-Engineer--Experienced-or-Senior-Level-_JR2026523964-2?utm_source=zapply) |
+| **Intel** | Dir Foundry Business Development | Oregon Hillsboro | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Dir-Foundry-Business-Development_JR0287068?utm_source=zapply) |
 | **Invenergy** | Intern, Data Engineering (Operations Engineering) | Chicago, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=zapply) |
 | **ASML** | Internship - Process Engineer (Metrology, Inspection, and QC) | Wilton, CT, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00360201?utm_source=zapply) |
 | **ASML** | Internship - Process Engineer (Metrology, Inspection, and QC) | Wilton, CT, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00360200?utm_source=zapply) |
@@ -106,6 +107,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **OpenAI** | Technical Program Manager, AI for Chip Design | San Francisco | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec?utm_source=zapply) |
 | **Johnson Controls** | Engineering Technician I | San Antonio-Texas-United States... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/San-Antonio-Texas-United-States-of-America/Engineering-Technician-I_WD30281991?utm_source=zapply) |
 | **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
+| **Draper** | Contested Environment Integration & Test Intern | Cambridge, MA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275?utm_source=zapply) |
 | **Hitachi** | Robotics Intern | Novi, Michigan, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119?utm_source=zapply) |
 | **Analog Devices** | RF Design Engineering Intern | US, MA, Wilmington | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1?utm_source=zapply) |
 | **Analog Devices** | Mechanical Engineering Intern | US, MA, Chelmsford, Elizabeth | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/Mechanical-Engineering-Intern_R267571?utm_source=zapply) |
@@ -163,8 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Zebra** | 2027 Summer Internship (US) - Electrical Engineer | Holtsville, New York | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628?utm_source=zapply) |
 | **Amentum** | Electronics Technician Maintenance I | WA-Oak Harbor | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-WA-Oak-Harbor/Electronics-Technician-Maintenance-I_R0178451?utm_source=zapply) |
 | **Motorola Solutions** | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area, More... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71547?utm_source=zapply) |
-| **Motorola Solutions** | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area, More... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71548?utm_source=zapply) |
-| **KION Group** | Engineering & Delivery Optimization Co-op Intern | Grand Rapids, MI, United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100356-1?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -203,7 +203,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SambaNova Systems** | RTL Design Engineer Intern | Austin, Texas, United States | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004&utm_source=zapply) |
 | **Cisco** | ASIC DFT Engineer I (Full Time) - United States | San Jose, California | 4w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030926EXTERNALENGLOBAL/ASIC-DFT-Engineer-I-Full-Time-United-States?utm_source=zapply) |
 | **Analog Devices** | Digital Design Engineer Intern | NC Durham | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Digital-Design-Engineer-Intern_R265298?utm_source=zapply) |
-| **Draper** | Analog ASIC Design Intern (Summer 2027) | Cambridge, MA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Analog-ASIC-Design-Intern--Summer-2027-_JR003085?utm_source=zapply) |
 | **Ambarella** | ASIC Design Engineer Intern | Headquarters | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/ASIC-Design-Engineer-Intern_JR100357?utm_source=zapply) |
 | **HPE** | ASIC Intern | Sunnyvale, California, United... | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/ASIC-Intern_1214034?utm_source=zapply) |
 | **HPE** | ASIC Intern | Roseville, California, United... | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/ASIC-Intern_1214020?utm_source=zapply) |
@@ -328,9 +327,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Neuralink** | Electrical Test Engineer Intern | South San Francisco,... | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003&utm_source=zapply) |
 | **Samsung Semiconductor** | Intern, RF Analog Circuit Design Engineer | San Jose, California, United States | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8213439003?utm_source=zapply) |
 | **Lucid Motors** | Power Electronics Control Engineer Intern, Summer 2027 | Newark, CA | 4w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007&utm_source=zapply) |
+| **iRhythm** | Electrical Test Engineering Co-op Intern January-June 2027 | San Francisco, CA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://irhythmtech.wd5.myworkdayjobs.com/iRhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op-Intern-January-June-2027_JR1785?utm_source=zapply) |
 | **Nissan** | New Model Tech Quality Validation Engineer Intern - Summer 2027 - Smyrna, TN | Smyrna, Tennessee - United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/New-Model-Tech-Quality-Validation-Engineer-Intern---Summer-2027---Smyrna--TN_R00214251?utm_source=zapply) |
 | **Rockwell Automation** | Intern, Test Engineering (Milwaukee, WI) | Milwaukee, Wisconsin, United States | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553?utm_source=zapply) |
-| **iRhythm** | Electrical Test Engineering Co-op Intern January-June 2027 | San Francisco, CA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://irhythmtech.wd5.myworkdayjobs.com/iRhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op-Intern-January-June-2027_JR1785?utm_source=zapply) |
 | **Ambarella** | Mixed Signal Engineer Intern | Headquarters | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ambarella.wd108.myworkdayjobs.com/ambarella/job/US-Headquarters/Mixed-Signal-Engineer-Intern_JR100361?utm_source=zapply) |
 | **Plexus** | Intern - Test Engineer (Summer 2027) | Neenah, WI | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Test-Engineer--Summer-2027-_R040065?utm_source=zapply) |
 | **Plexus** | Intern - Analog Engineer (Summer 2027) | Neenah, WI | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Analog-Engineer--Summer-2027-_R040980?utm_source=zapply) |
@@ -469,7 +468,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2210 current opportunities from 294 companies**
+**🎯 2209 current opportunities from 295 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
