@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-2189-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-1917-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-293-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-2188-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-1916-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-292-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -89,7 +89,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Systems Engineering Intern | Odenton, MD | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Systems-Engineering-Intern_R-00199531?utm_source=zapply) |
 | **Leidos** | Design Engineer I - Traffic Control/Permitting (New Grads Welcome!) | 7 Locations | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Design-Engineer-I---Traffic-Control-Permitting--New-Grads-Welcome--_R-00199514?utm_source=zapply) |
 | **OpenAI** | Technical Program Manager, AI for Chip Design | San Francisco | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec?utm_source=zapply) |
-| **Occidental Petroleum** | Automation System Integrator | Midland, Texas | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oxy.wd5.myworkdayjobs.com/Corporate/job/Midland-Texas/Automation-System-Integrator_JR111715?utm_source=zapply) |
+| **Hitachi** | Controls Engineering Internship/Co-op | Holland, Michigan, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Applications-Engineering-Internship-Co-op_R0144978?utm_source=zapply) |
 | **Marvell** | Design for Test Intern, BS - Summer 2027 | Morrisville, NC | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Morrisville-NC/Design-for-Test-Intern--BS---Summer-2027_2604511?utm_source=zapply) |
 | **Marvell** | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1?utm_source=zapply) |
 | **Northrop Grumman** | 2027 H/W Electronics Engineering Intern – Buffalo NY | United States-New York-Buffalo | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833?utm_source=zapply) |
@@ -103,11 +103,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Allegion** | Summer Intern – Mechanical Engineer – Indianapolis, IN | Indianapolis, IN - Hague Rd | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2?utm_source=zapply) |
 | **Moog** | Intern, Product Engineering | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Product-Engineering_R-26-21961?utm_source=zapply) |
 | **Micron Technology** | New College Grad - Equipment Engineer | Manassas, VA -  Fab 6 | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer_JR119830?utm_source=zapply) |
-| **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
 | **Applied Materials** | New College Grad - Process Engineer - MS/PhD (Spring 2027) | Santa Clara,CA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Process-Engineer---MS-PhD--Winter-2026-_R2636201?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336073?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336042-1?utm_source=zapply) |
-| **Hitachi** | Robotics Intern | Novi, Michigan, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119?utm_source=zapply) |
 | **Lockheed Martin** | Engineering Intern | Mount Laurel, NJ | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478131488?utm_source=zapply) |
 | **RTX** | System Safety Engineer I | AZ-TUCSON | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-800--1151-E-Hermans-Rd--BLDG-800/System-Safety-Engineer-I_01895354?utm_source=zapply) |
 | **RTX** | Electrical Engineer I | IN-FT WAYNE | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Electrical-Engineer-I_01884551?utm_source=zapply) |
@@ -137,8 +135,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amentum** | Engineering Technician VI | FL-Kennedy Space | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-FL-Kennedy-Space-Center/Engineering-Technician-VI_R0178668?utm_source=zapply) |
 | **Leidos** | Early Career Air Defense Systems Engineer | Huntsville, AL | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484?utm_source=zapply) |
 | **RTX** | Systems Engineer I - AMRAAM | AZ-TUCSON | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-848--1151-E-Hermans-Rd--BLDG-848/Systems-Engineer-I---AMRAAM_01894379?utm_source=zapply) |
+| **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
+| **Hitachi** | Robotics Intern | Novi, Michigan, United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119?utm_source=zapply) |
+| **Carnegie Mellon University** | Academic Advisor - College of Engineering - Department of Electrical and Computer Engineering | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Academic-Advisor---College-of-Engineering---Department-of-Electrical-and-Computer-Engineering_2025486-1?utm_source=zapply) |
 | **KION Group** | Controls Engineer (New Graduate/Early Career) | Grand Rapids MI United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1?utm_source=zapply) |
-| **GE Aerospace** | Electromechanical Technician | Norwich | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Norwich/Electromechanical-Technician_R5044468-1?utm_source=zapply) |
 | **AeroVironment** | Electrical Engineering Intern | San Luis Obispo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639?utm_source=zapply) |
 | **Analog Devices** | RF Design Engineering Intern | US, MA, Wilmington | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1?utm_source=zapply) |
 | **Analog Devices** | Mechanical Engineering Intern | US, MA, Chelmsford, Elizabeth | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/Mechanical-Engineering-Intern_R267571?utm_source=zapply) |
@@ -148,7 +148,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Teledyne** | Mechanical Engineering Intern | Miamisburg, OH | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Miamisburg-OH/Mechanical-Engineering-Intern_REQ35562?utm_source=zapply) |
 | **Teledyne** | Engineering Technician | Huntsville, AL | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Engineering-Technician_REQ38756?utm_source=zapply) |
 | **Entegris** | Engineering Technician, Mon-Fri, 6 am to 2:30 pm | Aurora, IL | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Engineering-Technician--Mon-Fri--6-am-to-2-30-pm_REQ-16028?utm_source=zapply) |
-| **Carnegie Mellon University** | Academic Advisor - College of Engineering - Department of Electrical and Computer Engineering | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Academic-Advisor---College-of-Engineering---Department-of-Electrical-and-Computer-Engineering_2025486-1?utm_source=zapply) |
 | **GlobalFoundries** | US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027) | USA - Vermont - Essex Junction | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656?utm_source=zapply) |
 | **Fresenius Medical Care** | Product Development Engineer I | Ogden, UT, USA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Ogden-UT-USA/Product-Development-Engineer-I_R0275211?utm_source=zapply) |
 | **Johnson Controls** | Mechanical Engineering Intern | Marinette-Wisconsin-United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Marinette-Wisconsin-United-States-of-America/Mechanical-Engineering-Intern_WD30287910?utm_source=zapply) |
@@ -165,6 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Cowboy Space** | Intern, Launch & Satellite 2027 | Kent, Washington | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad?utm_source=zapply) |
 | **AMCA** | Intern, Mechanical Engineering | El Segundo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Amca/226aaadd-420d-4a8b-a251-2e8d4e6499cb?utm_source=zapply) |
 | **Toyota Research Institute** | Robotics Intern, Interactive Robot Policy Learning | Cambridge, MA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab?utm_source=zapply) |
+| **Intel** | CPU Physical Design Engineering Intern | Texas Austin | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -468,7 +468,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2189 current opportunities from 293 companies**
+**🎯 2188 current opportunities from 292 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
