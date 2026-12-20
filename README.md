@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-2253-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-1974-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-302-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-2224-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-1945-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-301-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **DLB Associates** | QAQC Field Specialist I | Fort Wayne, IN | First seen 28m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/dlb-associates/jobs/aad26830-4417-45fd-a793-a4994efb492f?utm_source=zapply) |
+| **DLB Associates** | QAQC Field Specialist I | Fort Wayne, IN | First seen 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/dlb-associates/jobs/aad26830-4417-45fd-a793-a4994efb492f?utm_source=zapply) |
+| **TTM Technologies** | Service Administrator | Farmingdale, NY | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Service-Administrator_R19690?utm_source=zapply) |
 | **Boeing** | Ground Systems Integration Engineer (Experienced or Senior Level) | USA - Berkeley, MO | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Ground-Systems-Integration-Engineer--Experienced-or-Senior-Level-_JR2026523964-2?utm_source=zapply) |
 | **Jabil** | Industrial Automation Engineer I : CVG100 : 401 | Florence, KY | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Industrial-Engineer-I---CVG100---401_J2465797?utm_source=zapply) |
 | **Applied Materials** | Engineering Technician IV | Santa Clara,CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Engineering-Technician-IV_R2636239-1?utm_source=zapply) |
@@ -111,12 +112,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Engineering Intern | Mount Laurel, NJ | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478131488?utm_source=zapply) |
 | **Planet** | Intern, Electrical Engineer | San Francisco, CA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/planetlabs/jobs/8458174?utm_source=zapply) |
 | **Monarch Quantum** | Technology Track - 2027 Monarch Quantum Summer Internship Program | San Diego, California | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://monarch-quantum.workable.com/jobs/354B8E0ED9?utm_source=zapply) |
-| **Ford Motor Company** | Structures CAD Designer - Defense | Dearborn, MI, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76007?utm_source=zapply) |
-| **Honeywell Aerospace** | Engineering Technician I | Minneapolis, MN, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131661?utm_source=zapply) |
-| **Honeywell** | Exp Mfg Engineering Technician | Northford, CT, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164293?utm_source=zapply) |
 | **SAIC** | SCA Engineering Technician IV | Crane, IN, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620169?utm_source=zapply) |
 | **SAIC** | SCA Engineering Technician IV | Crane, IN, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620172?utm_source=zapply) |
 | **SAIC** | SCA Engineering Technician IV | Crane, IN, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620175?utm_source=zapply) |
+| **Ford Motor Company** | Structures CAD Designer - Defense | Dearborn, MI, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76007?utm_source=zapply) |
+| **Honeywell Aerospace** | Engineering Technician I | Minneapolis, MN, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131661?utm_source=zapply) |
+| **Honeywell** | Exp Mfg Engineering Technician | Northford, CT, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164293?utm_source=zapply) |
 | **BAE Systems** | Tactical Solutions Systems Engineering Intern, Summer 2027 | Westminster, Colorado | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply) |
 | **Nokia** | Quantum Optics and RF Hardware Intern | United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799?utm_source=zapply) |
 | **Nokia** | Bell Labs RFIC Design Intern | United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011?utm_source=zapply) |
@@ -131,6 +132,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Rocket Lab** | HITL Engineer I: Development and Test | Long Beach, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003?utm_source=zapply) |
 | **Amentum** | Propulsion Structures Summer Intern | AL-Huntsville | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Propulsion-Structures-Summer-Intern_R0178777?utm_source=zapply) |
 | **Amentum** | Engineering Technician VI | FL-Kennedy Space | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-FL-Kennedy-Space-Center/Engineering-Technician-VI_R0178668?utm_source=zapply) |
+| **AeroVironment** | Electrical Engineering Intern | San Luis Obispo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639?utm_source=zapply) |
 | **Bloom Energy** | Electrical Engineering Intern (Masters) | San Jose, California | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385?utm_source=zapply) |
 | **Entegris** | Engineering Technician, Mon-Fri, 6 am to 2:30 pm | Aurora, IL | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Engineering-Technician--Mon-Fri--6-am-to-2-30-pm_REQ-16028?utm_source=zapply) |
 | **Caterpillar** | Assembly & Test Specialist - 2nd and 3rd Shifts - East Peoria Bldg KK - Supplemental | East Peoria, Illinois | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Assembly---Test-Specialist---2nd-and-3rd-Shifts---East-Peoria-Bldg-KK---Supplemental_R0000410239?utm_source=zapply) |
@@ -141,7 +143,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Carnegie Mellon University** | Academic Advisor - College of Engineering - Department of Electrical and Computer Engineering | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Academic-Advisor---College-of-Engineering---Department-of-Electrical-and-Computer-Engineering_2025486-1?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336073?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336042-1?utm_source=zapply) |
-| **AeroVironment** | Electrical Engineering Intern | San Luis Obispo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639?utm_source=zapply) |
 | **Becton Dickinson** | R&D Project Management Office Intern (Biomedical or Mechanical Engineering) | USA NJ - Franklin Lakes | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NJ---Franklin-Lakes/R-D-Project-Management-Office-Intern--Biomedical-or-Mechanical-Engineering-_R-562490-1?utm_source=zapply) |
 | **Teledyne** | Mechanical Engineering Intern | Miamisburg, OH | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Miamisburg-OH/Mechanical-Engineering-Intern_REQ35562?utm_source=zapply) |
 | **Teledyne** | Engineering Technician | Huntsville, AL | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Engineering-Technician_REQ38756?utm_source=zapply) |
@@ -164,7 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **WSP** | Construction Management Intern | Rancho Cordova, CA, United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26903?utm_source=zapply) |
 | **WSP** | Substation Engineering Intern | Lakewood, CO, United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26837?utm_source=zapply) |
 | **BAE Systems** | Operations Engineering (Industrial, Mechanical, Electrical) Co-op, Summer/Fall 2027 | Cedar Rapids, Iowa | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130509BR/Operations-Engineering-Industrial-Mechanical-Electrical-Co-op-Summer-Fall-2027?utm_source=zapply) |
-| **Cowboy Space** | Intern, Launch & Satellite 2027 | Kent, Washington | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -270,9 +270,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Jabil** | Test Engineering Technician | Florence, KY | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Technician_J2475527?utm_source=zapply) |
 | **Peak Energy** | Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start) | Broomfield, Colorado | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/peakenergy/jobs/5331353007?utm_source=zapply) |
 | **Pacific Fusion** | Summer 2027 Pulsed Power Engineering Internship | Los Lunas, NM | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009?utm_source=zapply) |
+| **AeroVironment** | Manufacturing Test Engineering Multiple Levels | Albuquerque, NM | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Manufacturing-Test-Engineering-Multiple-Levels_9492?utm_source=zapply) |
 | **Allegion** | Summer Intern -- Product Assurance Test Engineer | Farmington, CT | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allegion.wd5.myworkdayjobs.com/careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645-1?utm_source=zapply) |
 | **Shield AI** | Summer 2027 - Flight Test Engineering Intern - 001 | Dallas, TX, US | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply) |
-| **AeroVironment** | Manufacturing Test Engineering Multiple Levels | Albuquerque, NM | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Manufacturing-Test-Engineering-Multiple-Levels_9492?utm_source=zapply) |
 | **Rocket Lab** | Test Engineer I | Middle River, MD | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003?utm_source=zapply) |
 | **Sierra Nevada Corporation** | Test Engineer I | Sparks, NV | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Test-Engineer-I_R0031465?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329?utm_source=zapply) |
@@ -304,8 +304,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Motorola Solutions** | Test Engineering Summer Internship 2027 | Greater Chicago Area | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Test-Engineering-Summer-Internship-2027_R71140?utm_source=zapply) |
 | **Microchip Technology** | Intern-Engineering (Power Electronics) | AZ - Chandler | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://microchiphr.wd5.myworkdayjobs.com/External/job/AZ---Chandler/Intern-Engineering--Power-Electronics-_R4971-26?utm_source=zapply) |
 | **Castelion** | Development Test Engineering Intern | Torrance, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009?utm_source=zapply) |
-| **Crane Co.** | Test Engineering Intern | Lynnwood, Washington | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024?utm_source=zapply) |
 | **OCLC** | Test Engineer Intern | Dublin, OH / Hybrid | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980?utm_source=zapply) |
+| **Crane Co.** | Test Engineering Intern | Lynnwood, Washington | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024?utm_source=zapply) |
 | **Lockheed Martin** | Systems Integration/Test Engineer Asc - Early Career | Louisville, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478266555?utm_source=zapply) |
 | **Eaton** | Power Electronics Engineering Specialist | Menomonee Falls, Wisconsin,... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240247212?utm_source=zapply) |
 | **Analog Devices** | Manufacturing Test Engineering Intern | US, MA, Chelmsford, Alpha | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924?utm_source=zapply) |
@@ -472,7 +472,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2253 current opportunities from 302 companies**
+**🎯 2224 current opportunities from 301 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
