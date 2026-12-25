@@ -16,7 +16,7 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-2039-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-2038-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
   <img src="https://img.shields.io/badge/Hardware%20Engineer-1787-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
   <img src="https://img.shields.io/badge/Companies-287-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,16 +65,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
+| **Invenergy** | Intern, Electrical Engineering (Thermal) | Chicago, IL | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1?utm_source=zapply) |
 | **Tesla** | Internship, Architecture & Structural Engineer, Infrastructure (Summer 2027) | AUSTIN, TX, United States | First seen 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292363?utm_source=zapply) |
 | **Tesla** | Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292290?utm_source=zapply) |
 | **Tesla** | Internship, New Technology, Cell Engineering (Winter/Spring 2027) | Palo Alto, CA, United States | First seen 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292186?utm_source=zapply) |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
-| **Voyager Technologies** | Cable Harness Engineer I | Pittsburgh, PA | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552748009?utm_source=zapply) |
+| **Voyager Technologies** | Cable Harness Engineer I | Pittsburgh, PA | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552748009?utm_source=zapply) |
 | **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Milpitas, California, United... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219282?utm_source=zapply) |
 | **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | All, Louisiana, United States... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-Louisiana-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219284?utm_source=zapply) |
 | **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Ft. Collins, Colorado, United... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219285?utm_source=zapply) |
-| **NREL** | Post Undergraduate (Year-Round) Intern – Photocatalysis | Golden, CO | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate--Year-Round--Intern---Photocatalysis_R14734?utm_source=zapply) |
 | **Parsons** | Structural Engineering Intern - Summer 2027 | SC, Columbia, R185689 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---SC-Columbia/Structural-Engineering-Intern---Summer-2027_R185689?utm_source=zapply) |
 | **Parsons** | Structural Engineering Intern - Summer 2027 | GA, Sandy Springs, R185639 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---GA-Sandy-Springs/Structural-Engineering-Intern---Summer-2027_R185639?utm_source=zapply) |
 | **Parsons** | STRUCTURAL ENGINEER INTERN | CA, Pasadena, R187670 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---CA-Pasadena/STRUCTURAL-ENGINEER-INTERN_R187670?utm_source=zapply) |
@@ -131,6 +130,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Systems Engineer (Modeling & Simulation) - Early Career | Mount Laurel, NJ | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478692309?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | North Carolina - Charlotte | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Designer-I_2026-26158?utm_source=zapply) |
 | **Eaton** | Electronics Hardware Engineer Intern | Moon Township, Pennsylvania,... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240985494?utm_source=zapply) |
+| **Curtiss-Wright** | Engineering Test Manager | NC-Shelby | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-NC-Shelby/Engineering-Test-Manager_JR14573?utm_source=zapply) |
 | **Analog Devices** | Design Verification Engineering Intern | US, AZ, Chandler, East Elliot | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1?utm_source=zapply) |
 | **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **AeroVironment** | Electrical Engineering Intern | San Luis Obispo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Luis-Obispo-CA/Electrical-Engineering-Intern_9639?utm_source=zapply) |
@@ -281,8 +281,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Allegion** | Summer Intern -- Product Assurance Test Engineer | Farmington, CT | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://allegion.wd5.myworkdayjobs.com/careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645-1?utm_source=zapply) |
 | **Rocket Lab** | Test Engineer I | Middle River, MD | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003?utm_source=zapply) |
 | **Micron Technology** | New College Grad - NAND Custom Test Circuit Design Engineer | San Jose, CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/NAND-Custom-Test-Circuit-Design-Engineer_JR117243?utm_source=zapply) |
-| **Sierra Nevada Corporation** | Test Engineer I | Sparks, NV | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Test-Engineer-I_R0031465?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329?utm_source=zapply) |
+| **Sierra Nevada Corporation** | Test Engineer I | Sparks, NV | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Test-Engineer-I_R0031465?utm_source=zapply) |
 | **Castelion** | Junior Avionics Test Engineer | Torrance, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/castelioncorporation/jobs/4557418009?utm_source=zapply) |
 | **Vertiv** | Test Engineering Intern (Summer 2027) | Huntsville, AL, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284957?utm_source=zapply) |
 | **AMCA** | Electrical Design Engineer I | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Amca/ccfc6317-5e7b-48c9-a378-6bf79370d093?utm_source=zapply) |
@@ -372,7 +372,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Jabil** | Quality Engineer I - Jabil Defense and Aerospace | St. Petersburg/Tampa, FL | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Quality-Engineer-I---Jabil-Defense-and-Aerospace_J2475055?utm_source=zapply) |
 | **CoBot** | Mechanical Engineer Intern, Design & Validation | Santa Clara | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a?utm_source=zapply) |
 | **Intel** | Electrical Validation Intern | US, Oregon, Hillsboro | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Electrical-Validation-Intern_JR0287287?utm_source=zapply) |
-| **Lumentum** | Internship - Test Development | USA - CA - San Jose | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Test-Development_20261580?utm_source=zapply) |
 | **Shield AI** | 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426 | Seattle, WA, US | 2026-10-13 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b?utm_source=zapply) |
 | **Astranis** | Hardware Test Intern (Winter 2027) | San Francisco | 2026-09-22 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/astranis/jobs/4707012006?utm_source=zapply) |
 | **Contoro Robotics** | Robotics Engineer Intern - Test & Validation (Fall 2026) | Austin, TX | 2026-09-16 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/contoro/cf7c8043-8fbe-4c7e-b91f-ee6db2a616c5?utm_source=zapply) |
@@ -463,7 +462,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 2039 current opportunities from 287 companies**
+**🎯 2038 current opportunities from 287 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
