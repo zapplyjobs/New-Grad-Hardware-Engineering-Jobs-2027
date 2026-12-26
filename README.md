@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-1928-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-1683-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-280-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-1895-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-1653-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-278-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -98,7 +98,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | Silicon Material Engineering Project Specialist | Cupertino | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200695952/silicon-material-engineering-project-specialist?utm_source=zapply) |
 | **Lockheed Martin** | Systems Engineer Intern | Sunnyvale, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478604924?utm_source=zapply) |
 | **Smiths Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308?utm_source=zapply) |
-| **Microsoft** | Land Development Easements Manager South Europe | United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557136812?utm_source=zapply) |
+| **Microsoft** | Land Development Easements Manager South Europe | United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557136812?utm_source=zapply) |
 | **Barry-Wehmiller** | Mechanical Engineering Intern | Green Bay, WI | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Mechanical-Engineering-Intern_R023445-1?utm_source=zapply) |
 | **Barry-Wehmiller** | Electrical Engineering Intern | Green Bay, WI | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Electrical-Engineering-Intern_R023449?utm_source=zapply) |
 | **Crane Co.** | Mechanical Designer Intern | Lynnwood, Washington | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Mechanical-Designer-Intern_JR103191?utm_source=zapply) |
@@ -211,7 +211,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Samsung Research America Internship** | 2027 Spring Intern, Memory Subsystem, SoC Architecture | 665 Clyde Avenue, Mountain... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8949357002?utm_source=zapply) |
 | **AMD** | Technical Program Manager – Custom ASIC (Semi-Custom Engineering) | Austin, TX, United States | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers-amd.icims.com/jobs/92671/login?utm_source=zapply) |
 | **Reliable Robotics** | FPGA Engineering Intern (Summer 2027) | Mountain View, CA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54?utm_source=zapply) |
-| **Booz Allen Hamilton** | University - Spring 2027 Electronic Warfare FPGA Engineering Intern | Beavercreek, OH | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1?utm_source=zapply) |
 | **Meta** | ASIC EDA Infrastructure Engineer Intern | Sunnyvale, California, United... | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1883872846321140/?utm_source=zapply) |
 | **Amazon** | ASIC Engineer Intern, Summer 2027 | Sunnyvale, CA | 2026-10-13 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027?utm_source=zapply) |
 | **Meta** | ASIC Engineer Intern, Architecture | Sunnyvale, California, United... | 2026-10-09 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1096213456288397/?utm_source=zapply) |
@@ -240,7 +239,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Terranova** | Embedded Systems Intern – Summer 2027 | Berkeley | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f?utm_source=zapply) |
 | **Bosch Group** | AI for Embedded System Intern | Pittsburgh, PA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000165828909?utm_source=zapply) |
 | **Penn State University** | Embedded Systems and Hardware Co-Op | Warminster, PA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://psu.wd1.myworkdayjobs.com/Student/job/Warminster-PA/Embedded-Systems-and-Hardware-Co-Op_REQ_0000066566-1?utm_source=zapply) |
-| **Analog Devices** | Embedded Systems Co-Op | US, MA, Boston | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689?utm_source=zapply) |
 | **Terranova** | Embedded Systems Intern | Berkeley | 2026-09-26 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da?utm_source=zapply) |
 | **Qualcomm** | Embedded Engineering Internship - Summer 2027 | San Diego, CA | 2026-09-21 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.qualcomm.com/careers/job/446720737089?utm_source=zapply) |
 | **Flagship Pioneering** | Pioneering Intelligence: Data Science Co-Op (Embedded Science Team) | Cambridge, MA USA | 2026-09-08 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002?utm_source=zapply) |
@@ -354,7 +352,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Pivotal Software** | Internship, Flight Test Engineer (Summer 2027) | Palo Alto, CA | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b?utm_source=zapply) |
 | **onsemi** | Summer 2027 - Validation Engineering Intern | Nampa, ID, United States | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506606?utm_source=zapply) |
 | **onsemi** | Spring 2027 - Validation Engineering Intern | Nampa, ID, United States | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506611?utm_source=zapply) |
-| **GlobalFoundries** | New Product Development Test Engineer Intern (Summer 2027) | USA - Texas - Richardson | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer-Intern--Summer-2027-_JR-2603957?utm_source=zapply) |
+| **Bosch Group** | Project Management / Test Engineering Intern | Plymouth, MI | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000159649749?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -460,7 +458,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 1928 current opportunities from 280 companies**
+**🎯 1895 current opportunities from 278 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
