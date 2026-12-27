@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-388-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-324-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-106-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-383-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-319-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-102-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -96,7 +96,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Microsoft** | Land Development Easements Manager South Europe | United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557136812?utm_source=zapply) |
 | **Lockheed Martin** | Materials Engineer Asc - Early Career | Littleton, CO | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477452512?utm_source=zapply) |
 | **Aerospace Corporation** | Section Manager – Energy Generation | El Segundo, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Section-Manager---Energy-Generation_R017590?utm_source=zapply) |
-| **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **Radiance Technologies** | Junior Model-Based Systems Engineer | Beavercreek, OH | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/Junior-Model-Based-Systems-Engineer_HR102463?utm_source=zapply) |
 | **Boeing** | Guidance, Navigation & Controls Engineer (mid-level or lead)- Millennium Space Systems | USA - El Segundo, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Guidance--Navigation---Controls-Engineer--mid-level-or-lead---Millennium-Space-Systems_JR2026515985-5?utm_source=zapply) |
 | **Boeing** | Wire Design & Install Engr (Electrical/Electronic Installation Design) | USA - Saint Charles, MO | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Wire-Design---Install-Engr--Electrical-Electronic-Installation-Design-_JR2026532566?utm_source=zapply) |
@@ -111,6 +110,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Schweitzer Engineering Laboratories** | Designer I | North Carolina - Charlotte | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Designer-I_2026-26158?utm_source=zapply) |
 | **Applied Materials** | 2027 Process Support Engineer, New College Grad - Bachelor's or Master's (Multiple Locations!) | AustinTX | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/XMLNAME-2027-Process-Support-Engineer--New-College-Grad---Bachelor-s--Multiple-Locations--_R2632289?utm_source=zapply) |
 | **Lockheed Martin** | Systems Engineer Asc - Early Career | Marietta, GA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477014614?utm_source=zapply) |
+| **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **Apple** | PCB Designer | San Jose | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200616613/pcb-designer?utm_source=zapply) |
 | **Carnegie Mellon University** | Research Assistant - College of Engineering - Department of Biomedical Engineering | Pittsburgh, PA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Biomedical-Engineering_2025516?utm_source=zapply) |
 | **Leidos** | Entry Level Radar Signal Processing Engineer | Huntsville, AL | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Radar-Signal-Processing-Engineer_R-00199648?utm_source=zapply) |
@@ -136,7 +136,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Google** | Business Program Manager, Data Center Operations | United States | First seen 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/125139066181034694?utm_source=zapply) |
 | **Barry-Wehmiller** | CAD Designer | Alden, NY | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Alden-NY/CAD-Designer_R022895?utm_source=zapply) |
 | **General Atomics** | PC Board Designer | Poway, California | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5199679&utm_source=zapply) |
-| **WSP** | Early Careers Assistant Acoustic Consultant | Arlington, VA, United States | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101334?utm_source=zapply) |
 | **Planate Management Group** | Junior Electrical Engineer, EIT | Phoenix, Arizona | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgfv?utm_source=zapply) |
 | **Planate Management Group** | Junior Electrical Engineer, EIT | Annapolis, Maryland | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgf2?utm_source=zapply) |
 | **Planate Management Group** | Junior Electrical Engineer, EIT | Santa Fe, New Mexico | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgfs?utm_source=zapply) |
@@ -155,7 +154,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Early Career Air Defense Systems Engineer | Huntsville, AL | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484?utm_source=zapply) |
 | **Applied Materials** | New College Grad - Product Safety Engineer - Immediate Start (Bachelors/Masters - Santa Clara, CA) | Santa Clara,CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Product-Safety-Engineer---Immediate-Start--Bachelors-Masters---Santa-Clara--CA-_R2635599?utm_source=zapply) |
 | **KION Group** | Controls Engineer (New Graduate/Early Career) | Grand Rapids MI United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1?utm_source=zapply) |
-| **Texas Instruments** | Layout Designer-Knoxville,TN | Knoxville, TN, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020985?utm_source=zapply) |
 | **Caterpillar** | Assembly & Test Specialist - 2nd and 3rd Shifts - East Peoria Bldg KK - Supplemental | East Peoria, Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Assembly---Test-Specialist---2nd-and-3rd-Shifts---East-Peoria-Bldg-KK---Supplemental_R0000410239?utm_source=zapply) |
 | **Rocket Lab** | HITL Engineer I: Development and Test | Long Beach, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003?utm_source=zapply) |
 | **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
@@ -163,8 +161,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2023679?utm_source=zapply) |
 | **The Toro Company** | Mechanical Design Engineer I | Beatrice, NE | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Beatrice-NE/Mechanical-Design-Engineer-I_JR18025?utm_source=zapply) |
 | **NVIDIA** | Research Scientist, Robotics Research -  PhD New College Grad 2027 | US, WA, Seattle | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792?utm_source=zapply) |
-| **Generac** | Controls Engineer I | CO Fort Collins | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/USA---CO-Fort-Collins/Controls-Engineer-I_JR18655?utm_source=zapply) |
 | **Applied Materials** | NPC Engineering Mgr- MDP | Austin,TX | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/NPC-Engineering-Mgr--MDP_R2632479-1?utm_source=zapply) |
+| **BAE Systems** | Component Engineer - Entry Level | Fort Wayne, Indiana | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130063BR/Component-Engineer-Entry-Level?utm_source=zapply) |
+| **Caterpillar** | Battery Systems & Controls Engineering Specialist | Mossville, Illinois | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mossville-Illinois/Battery-Control-Systems-Engineering-Specialist_R0000401851?utm_source=zapply) |
+| **LLNL** | Design Drafter/Designer | Livermore, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017492316?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -340,7 +340,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 388 current opportunities from 106 companies**
+**🎯 383 current opportunities from 102 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
