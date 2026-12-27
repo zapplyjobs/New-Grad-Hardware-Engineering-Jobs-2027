@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-380-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-317-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-101-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-385-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-322-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-102-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -71,6 +71,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BAE Systems** | Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus | Broomfield, Colorado | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130634BR/Systems-Engineer-I-Core-Systems-Engineering-5-000-Sign-On-Bonus?utm_source=zapply) |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
 | **Voyager Technologies** | Cable Harness Engineer I | Pittsburgh, PA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552748009?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Milpitas, California, United... | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219282?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | All, Louisiana, United States... | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-Louisiana-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219284?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Ft. Collins, Colorado, United... | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219285?utm_source=zapply) |
 | **Parsons** | Junior Digital Signal Processing Engineer - TS/SCI | VA, Herndon, R182652 | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Digital-Signal-Processing-Engineer---TS-SCI_R182652?utm_source=zapply) |
 | **DLB Associates** | Engineering Team Lead, Electrical | Remote (United States) | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/dlb-associates/jobs/3b4da5e5-9622-4c32-9dce-c274952fe792?utm_source=zapply) |
 | **Boom Supersonic** | Mechanical Engineer (Early Career, Exceptional Talent) | Denver, CO | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/boom-supersonic/jobs/3cb7c9fb-6dfe-4e72-b4a9-89deb9a1cbf2?utm_source=zapply) |
@@ -107,10 +110,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Systems Engineer (Modeling & Simulation) - Early Career | Mount Laurel, NJ | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478692309?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | North Carolina - Charlotte | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Designer-I_2026-26158?utm_source=zapply) |
 | **Lockheed Martin** | Systems Engineer Asc - Early Career | Marietta, GA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477014614?utm_source=zapply) |
-| **Curtiss-Wright** | Engineering Test Manager | NC-Shelby | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-NC-Shelby/Engineering-Test-Manager_JR14573?utm_source=zapply) |
+| **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **Applied Materials** | 2027 Process Support Engineer, New College Grad - Bachelor's or Master's (Multiple Locations!) | AustinTX | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/XMLNAME-2027-Process-Support-Engineer--New-College-Grad---Bachelor-s--Multiple-Locations--_R2632289?utm_source=zapply) |
 | **Radiance Technologies** | Junior Model-Based Systems Engineer | Beavercreek, OH | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/Junior-Model-Based-Systems-Engineer_HR102463?utm_source=zapply) |
-| **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **Apple** | PCB Designer | San Jose | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200616613/pcb-designer?utm_source=zapply) |
 | **Leidos** | Entry Level Radar Signal Processing Engineer | Huntsville, AL | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Radar-Signal-Processing-Engineer_R-00199648?utm_source=zapply) |
 | **SpaceX** | RFIC Layout Designer (RFIC Engineering) | Irvine, CA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8996299002?gh_jid=8996299002&utm_source=zapply) |
@@ -163,8 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ALTEN Technology** | 3D CAD Specialist (ACC) | Toledo, Ohio, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328982007?utm_source=zapply) |
 | **ALTEN Technology** | Site Projects Coordinator | Toledo, Ohio, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328895007?utm_source=zapply) |
 | **Western Digital** | Photo Equipment Engineering | San Jose, CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WesternDigital/744000167473678?utm_source=zapply) |
-| **Hunter Douglas** | Automation & Controls Engineer I | Broomfield, Colorado, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8236558003?gh_jid=8236558003&utm_source=zapply) |
-| **GlobalFoundries** | Sr Process Integration Engineer (2027 New College Graduate) | USA - Vermont - Essex Junction | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Sr-Process-Integration-Engineer--2026-New-College-Graduate-_JR-2604916?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -339,7 +339,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 380 current opportunities from 101 companies**
+**🎯 385 current opportunities from 102 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
