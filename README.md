@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-382-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-318-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-101-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-384-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-320-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-103-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
+| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | Michigan Plymouth | First seen 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Designer-I_2026-23425?utm_source=zapply) |
 | **Ascension** | Registered Nurse Operating Room Robotics | Nashville, TN | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS31647EXTERNALENUS/Registered-Nurse-Operating-Room-Robotics?utm_source=zapply) |
 | **BAE Systems** | Entry Level Systems Engineer | San Diego, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129336BR/Entry-Level-Systems-Engineer?utm_source=zapply) |
@@ -81,6 +81,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670773781477394741?utm_source=zapply) |
 | **ByteDance** | Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start | San Jose, California | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7668484998475663621?utm_source=zapply) |
 | **ByteDance** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, California | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7665402536010680629?utm_source=zapply) |
+| **Aerospace Corporation** | Section Manager – Energy Generation | El Segundo, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Section-Manager---Energy-Generation_R017590?utm_source=zapply) |
+| **KION Group** | Electrical Installer 2 | Grand Rapids, MI, United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Installer-2_JR-0091819-1?utm_source=zapply) |
 | **Bracco** | Supplier Development Engineer I - Bracco Medical Technologies | USA, Eden Prairie, Minnesota, 55344 | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Supplier-Development-Engineer-I---Bracco-Medical-Technologies_JR100557?utm_source=zapply) |
 | **RTX** | RF Systems Engineer I (Onsite) | IN-FT WAYNE | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/RF-Systems-Engineer-I--Onsite-_01893891?utm_source=zapply) |
 | **RTX** | RF Systems Engineer I (Onsite) | CA-EL SEGUNDO-E01 | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/RF-Systems-Engineer-I--Onsite-_01893887?utm_source=zapply) |
@@ -88,7 +90,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Micron Technology** | New College Grad - Engineer, Advanced Packaging Development - Design Enablement & Layout | Boise, ID - Main Site | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Engineer--Advanced-Packaging-Development---Design-Enablement---Layout_JR119541-1?utm_source=zapply) |
 | **Micron Technology** | New College Grad - Thin Films Fab Equipment Engineer | Manassas, VA -  Fab 6 | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/New-College-Grad---Thin-Films-Fab-Equipment-Engineer_JR121629?utm_source=zapply) |
 | **Micron Technology** | New College Grad - PCVD Process Engineer | Boise, ID - ID1 | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/New-College-Grad---PCVD-Process-Engineer_JR121680?utm_source=zapply) |
-| **KION Group** | Electrical Installer 2 | Grand Rapids, MI, United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Installer-2_JR-0091819-1?utm_source=zapply) |
 | **Eaton** | Product Engineering Specialist - NEA and Connectors | Camarillo, California, USA, 93010 | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240089693?utm_source=zapply) |
 | **Apple** | Silicon Material Engineering Project Specialist | Cupertino | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200695952/silicon-material-engineering-project-specialist?utm_source=zapply) |
 | **Firefly Aerospace** | Cedar Park, Texas - Firefly Aerospace Engineering HIRING Event (February 11, 2027 INVITE ONLY) | Cedar Park, TX | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Cedar-Park--Texas---Firefly-Aerospace-Engineering-HIRING-Event--February-11--2027-INVITE-ONLY-_JR100614?utm_source=zapply) |
@@ -152,6 +153,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336073?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336042-1?utm_source=zapply) |
 | **Ford Motor Company** | Structures CAD Designer - Defense | Dearborn, MI, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76007?utm_source=zapply) |
+| **Trinzic** | Junior, Mid-Level, and Senior Level Radar Signals Processing Engineer | Beavercreek Township, Ohio | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Township-Ohio/Mid-Senior-Level-Radar-Signals-Processing-Engineer_R2125753-1?utm_source=zapply) |
 | **KION Group** | Controls Engineer (New Graduate/Early Career) | Grand Rapids MI United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1?utm_source=zapply) |
 | **Caterpillar** | Assembly & Test Specialist - 2nd and 3rd Shifts - East Peoria Bldg KK - Supplemental | East Peoria, Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Assembly---Test-Specialist---2nd-and-3rd-Shifts---East-Peoria-Bldg-KK---Supplemental_R0000410239?utm_source=zapply) |
 | **Rocket Lab** | HITL Engineer I: Development and Test | Long Beach, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003?utm_source=zapply) |
@@ -163,8 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **The Toro Company** | Mechanical Design Engineer I | Beatrice, NE | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Beatrice-NE/Mechanical-Design-Engineer-I_JR18025?utm_source=zapply) |
 | **NVIDIA** | Research Scientist, Robotics Research -  PhD New College Grad 2027 | US, WA, Seattle | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792?utm_source=zapply) |
 | **Caterpillar** | Battery Systems & Controls Engineering Specialist | Mossville, Illinois | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mossville-Illinois/Battery-Control-Systems-Engineering-Specialist_R0000401851?utm_source=zapply) |
-| **Analog Devices** | Designer, PCB Layout Engineering | US, MA, Wilmington | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Designer--PCB-Layout-Engineering_R269963?utm_source=zapply) |
-| **LLNL** | Design Drafter/Designer | Livermore, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017492316?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -340,7 +340,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 382 current opportunities from 101 companies**
+**🎯 384 current opportunities from 103 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
