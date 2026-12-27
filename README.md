@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-387-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-323-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-105-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-388-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-324-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-104-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 40m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
+| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 50m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
 | **Ascension** | Registered Nurse Operating Room Robotics | Nashville, TN | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS31647EXTERNALENUS/Registered-Nurse-Operating-Room-Robotics?utm_source=zapply) |
 | **BAE Systems** | Entry Level Systems Engineer | San Diego, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129336BR/Entry-Level-Systems-Engineer?utm_source=zapply) |
 | **Tesla** | Materials Planner, Powertrain | Sparks, NV, United States | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292030?utm_source=zapply) |
@@ -146,7 +146,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **DLB Associates** | QAQC Field Specialist I | Fort Wayne, IN | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/dlb-associates/jobs/aad26830-4417-45fd-a793-a4994efb492f?utm_source=zapply) |
 | **Jabil** | Industrial Automation Engineer I : CVG100 : 401 | Florence, KY | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Industrial-Engineer-I---CVG100---401_J2465797?utm_source=zapply) |
 | **Blue Origin** | Motor Designer | Longmont, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Longmont-CO/Motor-Designer-III_R70365?utm_source=zapply) |
-| **Occidental Petroleum** | Automation System Integrator | Midland, Texas | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oxy.wd5.myworkdayjobs.com/Corporate/job/Midland-Texas/Automation-System-Integrator_JR111715?utm_source=zapply) |
 | **General Motors** | VAA Electrical Coordinator | Lake Orion, Michigan, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/VAA-Electrical-Coordinator_JR-202625621?utm_source=zapply) |
 | **Oklo** | Fuel Fabrication Mechanical Design Engineer I | Idaho Falls, ID | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/oklo/jobs/6239793004?utm_source=zapply) |
 | **Oklo** | Fuel Fabrication Structural Engineer I | Santa Clara, CA or Remote | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/oklo/jobs/6239711004?utm_source=zapply) |
@@ -164,6 +163,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Early Career Air Defense Systems Engineer | Huntsville, AL | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484?utm_source=zapply) |
 | **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
 | **BAE Systems** | Component Engineer - Entry Level | Fort Wayne, Indiana | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130063BR/Component-Engineer-Entry-Level?utm_source=zapply) |
+| **The Toro Company** | Mechanical Design Engineer I | Beatrice, NE | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Beatrice-NE/Mechanical-Design-Engineer-I_JR18025?utm_source=zapply) |
 | **Caterpillar** | Battery Systems & Controls Engineering Specialist | Mossville, Illinois | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mossville-Illinois/Battery-Control-Systems-Engineering-Specialist_R0000401851?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -340,7 +340,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 387 current opportunities from 105 companies**
+**🎯 388 current opportunities from 104 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
