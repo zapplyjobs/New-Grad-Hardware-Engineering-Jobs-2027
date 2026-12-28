@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-383-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-320-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-102-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-384-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-321-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-103-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
-| **Schweitzer Engineering Laboratories** | Designer I | Michigan Plymouth | First seen 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Designer-I_2026-23425?utm_source=zapply) |
+| **JLL** | Specialist, Data Center Operations | Colorado City, TX | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
+| **Schweitzer Engineering Laboratories** | Designer I | Michigan Plymouth | First seen 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Designer-I_2026-23425?utm_source=zapply) |
 | **Ascension** | Registered Nurse Operating Room Robotics | Nashville, TN | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS31647EXTERNALENUS/Registered-Nurse-Operating-Room-Robotics?utm_source=zapply) |
 | **BAE Systems** | Entry Level Systems Engineer | San Diego, California | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129336BR/Entry-Level-Systems-Engineer?utm_source=zapply) |
 | **Tesla** | Materials Planner, Powertrain | Sparks, NV, United States | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292030?utm_source=zapply) |
@@ -99,6 +99,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Materials Engineer Asc - Early Career | Littleton, CO | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477452512?utm_source=zapply) |
 | **Hitachi** | Protection & Control CAD Designer | Raleigh, North Carolina, United... | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Protection---Control-CAD-Designer_R0152290?utm_source=zapply) |
 | **Tesla** | Test Specialist, Self-Driving (Afternoon Shift) | AUSTIN, TX, United States | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292901?utm_source=zapply) |
+| **Curtiss-Wright** | Engineering Test Manager | NC-Shelby | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-NC-Shelby/Engineering-Test-Manager_JR14573?utm_source=zapply) |
 | **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **Tesla** | Construction Project Manager, Tool Infrastructure | Sparks, NV, United States | First seen 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293508?utm_source=zapply) |
 | **Radiance Technologies** | Junior Model-Based Systems Engineer | Beavercreek, OH | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/Junior-Model-Based-Systems-Engineer_HR102463?utm_source=zapply) |
@@ -142,7 +143,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Planate Management Group** | Junior Electrical Engineer, EIT | Santa Fe, New Mexico | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgfs?utm_source=zapply) |
 | **DLB Associates** | QAQC Field Specialist I | Fort Wayne, IN | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/dlb-associates/jobs/aad26830-4417-45fd-a793-a4994efb492f?utm_source=zapply) |
 | **Jabil** | Industrial Automation Engineer I : CVG100 : 401 | Florence, KY | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Industrial-Engineer-I---CVG100---401_J2465797?utm_source=zapply) |
-| **Occidental Petroleum** | Automation System Integrator | Midland, Texas | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oxy.wd5.myworkdayjobs.com/Corporate/job/Midland-Texas/Automation-System-Integrator_JR111715?utm_source=zapply) |
 | **Blue Origin** | Motor Designer | Longmont, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Longmont-CO/Motor-Designer-III_R70365?utm_source=zapply) |
 | **General Motors** | VAA Electrical Coordinator | Lake Orion, Michigan, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/VAA-Electrical-Coordinator_JR-202625621?utm_source=zapply) |
 | **Oklo** | Fuel Fabrication Mechanical Design Engineer I | Idaho Falls, ID | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/oklo/jobs/6239793004?utm_source=zapply) |
@@ -339,7 +339,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 383 current opportunities from 102 companies**
+**🎯 384 current opportunities from 103 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
