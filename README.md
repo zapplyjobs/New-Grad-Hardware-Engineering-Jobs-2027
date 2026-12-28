@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-363-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-312-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-104-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-366-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-315-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-105-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -68,13 +68,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477448895?utm_source=zapply) |
 | **Lockheed Martin** | Member Engineering Stf | Mount Laurel, NJ | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478571545?utm_source=zapply) |
 | **JLL** | Specialist, Data Center Operations | Colorado City, TX | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
-| **Schweitzer Engineering Laboratories** | Designer I | Michigan Plymouth | First seen 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Designer-I_2026-23425?utm_source=zapply) |
+| **Schweitzer Engineering Laboratories** | Designer I | Michigan Plymouth | First seen 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Designer-I_2026-23425?utm_source=zapply) |
 | **Ascension** | Registered Nurse Operating Room Robotics | Nashville, TN | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ascension.org/us/en/job/AHEAHUUS31647EXTERNALENUS/Registered-Nurse-Operating-Room-Robotics?utm_source=zapply) |
 | **BAE Systems** | Entry Level Systems Engineer | San Diego, California | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129336BR/Entry-Level-Systems-Engineer?utm_source=zapply) |
 | **Tesla** | Materials Planner, Powertrain | Sparks, NV, United States | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292030?utm_source=zapply) |
 | **BAE Systems** | Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus | Broomfield, Colorado | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130634BR/Systems-Engineer-I-Core-Systems-Engineering-5-000-Sign-On-Bonus?utm_source=zapply) |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
 | **Voyager Technologies** | Cable Harness Engineer I | Pittsburgh, PA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552748009?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Milpitas, California, United... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219282?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | All, Louisiana, United States... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-Louisiana-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219284?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Ft. Collins, Colorado, United... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219285?utm_source=zapply) |
 | **Parsons** | Junior Digital Signal Processing Engineer - TS/SCI | VA, Herndon, R182652 | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Digital-Signal-Processing-Engineer---TS-SCI_R182652?utm_source=zapply) |
 | **DLB Associates** | Engineering Team Lead, Electrical | Remote (United States) | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/dlb-associates/jobs/3b4da5e5-9622-4c32-9dce-c274952fe792?utm_source=zapply) |
 | **Boom Supersonic** | Mechanical Engineer (Early Career, Exceptional Talent) | Denver, CO | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/boom-supersonic/jobs/3cb7c9fb-6dfe-4e72-b4a9-89deb9a1cbf2?utm_source=zapply) |
@@ -162,9 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336073?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336042-1?utm_source=zapply) |
 | **Carnegie Mellon University** | Academic Advisor - College of Engineering - Department of Electrical and Computer Engineering | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Academic-Advisor---College-of-Engineering---Department-of-Electrical-and-Computer-Engineering_2025486-1?utm_source=zapply) |
-| **KION Group** | Controls Engineer (New Graduate/Early Career) | Grand Rapids MI United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1?utm_source=zapply) |
-| **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
-| **NVIDIA** | Research Scientist, Robotics Research -  PhD New College Grad 2027 | US, WA, Seattle | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -234,7 +234,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AMCA** | Electrical Design Engineer I | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Amca/ccfc6317-5e7b-48c9-a378-6bf79370d093?utm_source=zapply) |
 | **KBR** | Graduate Electrical Power Engineer | Houston, Texas | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Houston-Texas/Graduate-Electrical-Power-Engineer_R2132545-1?utm_source=zapply) |
 | **Micron Technology** | New College Grad - Mixed Signal Design Engineer, HBM | Richardson, TX | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Richardson-TX/New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR120683?utm_source=zapply) |
-| **RTX** | Power Electronics Engineer I - Onsite | CA-EL SEGUNDO-R02 | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R02--1970-E-Imperial-Hwy--BLDG-R02/Power-Electronics-Engineer-I---Onsite_01883964?utm_source=zapply) |
+| **RTX** | Power Electronics Engineer I - Onsite | CA-EL SEGUNDO-R02 | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R02--1970-E-Imperial-Hwy--BLDG-R02/Power-Electronics-Engineer-I---Onsite_01883964?utm_source=zapply) |
 | **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003?utm_source=zapply) |
 | **Rocket Lab** | Integration & Test Engineer I | Long Beach, CA | 2026-10-14 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8015847003?utm_source=zapply) |
 | **Anduril** | 2027 Early Career Flight Test Engineer | Costa Mesa, California, United... | 2026-09-22 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/andurilindustries/jobs/5246225007?gh_jid=5246225007&utm_source=zapply) |
@@ -339,7 +339,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 363 current opportunities from 104 companies**
+**🎯 366 current opportunities from 105 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
