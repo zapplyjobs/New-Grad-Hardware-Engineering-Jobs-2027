@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-328-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-280-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-97-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-331-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-283-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-98-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -66,10 +66,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **KION Group** | Electrical Installer 2 | Grand Rapids, MI, United States | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Installer-2_JR-0098836-1?utm_source=zapply) |
-| **Micron Technology** | New College Grad: Engineer, Memory Innovation (CMBU) | San Jose, CA | 21m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172?utm_source=zapply) |
+| **SpaceX** | Dimensional Inspector - Turbine Wheels | Hawthorne, CA | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9001259002?gh_jid=9001259002&utm_source=zapply) |
+| **Micron Technology** | New College Grad: Engineer, Memory Innovation (CMBU) | San Jose, CA | 39m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172?utm_source=zapply) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2025536?utm_source=zapply) |
-| **Lockheed Martin** | Sys Engr-Field Tech Spt Supv - L3 | Fort Smith, AR | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477873915?utm_source=zapply) |
+| **Lockheed Martin** | Sys Engr-Field Tech Spt Supv - L3 | Fort Smith, AR | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477873915?utm_source=zapply) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering - E2 | Sunnyvale, CA | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478366751?utm_source=zapply) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Stf - E4 | Sunnyvale, CA | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996476349361?utm_source=zapply) |
 | **JLL** | Specialist, Data Center Operations | Colorado City, TX | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
@@ -118,16 +119,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | PCB Designer | San Jose | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200616613/pcb-designer?utm_source=zapply) |
 | **Northrop Grumman** | Structural Engineers / Design Engineers – 2 / 3 | United States Utah Corinne | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Corinne/Structural-Engineers---Design-Engineers---2---3_R10257041?utm_source=zapply) |
 | **SpaceX** | RFIC Layout Designer (RFIC Engineering) | Irvine, CA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8996299002?gh_jid=8996299002&utm_source=zapply) |
+| **Caterpillar** | Condition Monitoring Advisor | Westminster, Colorado | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Westminster-Colorado/Condition-Monitoring-Advisor_R0000409601-1?utm_source=zapply) |
 | **Barry-Wehmiller** | CAD Designer | Alden, NY | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Alden-NY/CAD-Designer_R022895?utm_source=zapply) |
 | **General Motors** | Electrical Diagnostician | Spring Hill, Tennessee, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/Electrical-Diagnostician_JR-202625870?utm_source=zapply) |
-| **Stantec** | Electrical Designer - EIT | Irvine, CA, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009481?utm_source=zapply) |
 | **General Atomics** | PC Board Designer | Poway, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240641&utm_source=zapply) |
+| **Stantec** | Electrical Designer - EIT | Irvine, CA, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009481?utm_source=zapply) |
 | **Thalle Construction Company** | Entry Level Field Engineer | Florida, None | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://thalle.hire.trakstar.com/jobs/fk0zgjx?utm_source=zapply) |
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Southaven, MS | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002&utm_source=zapply) |
-| **SpaceX** | Power Systems Specialist – Modeling & Studies | Memphis, TN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002&utm_source=zapply) |
 | **GlobalFoundries** | Device Compact Modeling Engineer (2027 New College Graduate) | USA - New York - Malta | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318?utm_source=zapply) |
 | **Second Order Effects** | Mechanical Engineer I | El Segundo, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.gem.com/soeffects/am9icG9zdDqUX_IRmBg_SK-m59mKgyWO?utm_source=zapply) |
-| **Caterpillar** | Condition Monitoring Advisor | Westminster, Colorado | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Westminster-Colorado/Condition-Monitoring-Advisor_R0000409601-1?utm_source=zapply) |
 | **Carnegie Mellon University** | Research Assistant - College of Engineering - Department of Biomedical Engineering | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Biomedical-Engineering_2025516?utm_source=zapply) |
 | **Microsoft** | Data Center Operations Management | Chicago, Illinois, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557079473?utm_source=zapply) |
 | **Motional** | Triage Shift Lead | Las Vegas, Nevada, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motional.com/open-positions/?gh_jid=8238992003&utm_source=zapply#/8238992003) |
@@ -152,10 +152,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Design Engineer I - Traffic Control/Permitting (New Grads Welcome!) | 7 Locations | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Remote-US/Design-Engineer-I---Traffic-Control-Permitting--New-Grads-Welcome--_R-00199514?utm_source=zapply) |
 | **OpenAI** | Technical Program Manager, AI for Chip Design | San Francisco | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec?utm_source=zapply) |
 | **Jabil** | Industrial Automation Engineer I : CVG100 : 401 | Florence, KY | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Industrial-Engineer-I---CVG100---401_J2465797?utm_source=zapply) |
+| **Caterpillar** | Assembly & Test Specialist - 2nd and 3rd Shifts - East Peoria Bldg KK - Supplemental | East Peoria, Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Assembly---Test-Specialist---2nd-and-3rd-Shifts---East-Peoria-Bldg-KK---Supplemental_R0000410239?utm_source=zapply) |
 | **KION Group** | Controls Engineer (New Graduate/Early Career) | Grand Rapids MI United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineer--New-Graduate-Early-Career-_JR-0096964-1?utm_source=zapply) |
 | **Ford Motor Company** | Structures CAD Designer - Defense | Dearborn, MI, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76007?utm_source=zapply) |
 | **Carnegie Mellon University** | Academic Advisor - College of Engineering - Department of Electrical and Computer Engineering | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Academic-Advisor---College-of-Engineering---Department-of-Electrical-and-Computer-Engineering_2025486-1?utm_source=zapply) |
-| **Caterpillar** | Assembly & Test Specialist - 2nd and 3rd Shifts - East Peoria Bldg KK - Supplemental | East Peoria, Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Assembly---Test-Specialist---2nd-and-3rd-Shifts---East-Peoria-Bldg-KK---Supplemental_R0000410239?utm_source=zapply) |
 | **Rocket Lab** | HITL Engineer I: Development and Test | Long Beach, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8237488003?utm_source=zapply) |
 | **Applied Materials** | New College Grad - Product Safety Engineer - Immediate Start (Bachelors/Masters - Santa Clara, CA) | Santa Clara,CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Product-Safety-Engineer---Immediate-Start--Bachelors-Masters---Santa-Clara--CA-_R2635599?utm_source=zapply) |
 | **Leidos** | Early Career Air Defense Systems Engineer | Huntsville, AL | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484?utm_source=zapply) |
@@ -336,7 +336,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 328 current opportunities from 97 companies**
+**🎯 331 current opportunities from 98 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
