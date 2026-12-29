@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-331-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-282-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-97-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-330-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-281-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-96-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -68,9 +68,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **KION Group** | Electrical Installer 2 | Grand Rapids, MI, United States | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Installer-2_JR-0098836-1?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2025536?utm_source=zapply) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
-| **SpaceX** | Dimensional Inspector - Turbine Wheels | Hawthorne, CA | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9001259002?gh_jid=9001259002&utm_source=zapply) |
+| **SpaceX** | Dimensional Inspector - Turbine Wheels | Hawthorne, CA | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9001259002?gh_jid=9001259002&utm_source=zapply) |
 | **Lockheed Martin** | Sys Engr-Field Tech Spt Supv - L3 | Fort Smith, AR | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477873915?utm_source=zapply) |
-| **Lockheed Martin** | Guidance/Navigation/Control Engineering - E2 | Sunnyvale, CA | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478366751?utm_source=zapply) |
+| **Lockheed Martin** | Guidance/Navigation/Control Engineering - E2 | Sunnyvale, CA | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478366751?utm_source=zapply) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Stf - E4 | Sunnyvale, CA | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996476349361?utm_source=zapply) |
 | **Micron Technology** | Analytical Chemist | Boise, ID - Main Site | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Analytical-Chemist_JR111815?utm_source=zapply) |
 | **Micron Technology** | New College Grad: Engineer, Memory Innovation (CMBU) | San Jose, CA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172?utm_source=zapply) |
@@ -105,7 +105,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Smiths Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308?utm_source=zapply) |
 | **Microsoft** | Land Development Easements Manager South Europe | United States | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557136812?utm_source=zapply) |
 | **Bracco** | Supplier Development Engineer I - Bracco Medical Technologies | USA, Eden Prairie, Minnesota, 55344 | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Supplier-Development-Engineer-I---Bracco-Medical-Technologies_JR100557?utm_source=zapply) |
-| **Microchip Technology** | Engineer I - Product (New Product Introduction) | CA - San Jose | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://microchiphr.wd5.myworkdayjobs.com/External/job/CA---San-Jose---3850-N-First-St/Engineer-I---Product--New-Product-Introduction-_R2437-26-1?utm_source=zapply) |
 | **Boeing** | Guidance, Navigation & Controls Engineer (mid-level or lead)- Millennium Space Systems | USA - El Segundo, CA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Guidance--Navigation---Controls-Engineer--mid-level-or-lead---Millennium-Space-Systems_JR2026515985-5?utm_source=zapply) |
 | **Boeing** | Structural Design Engineer (Experienced or Senior) | Saint Charles, MO | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Structural-Design-Engineer--Experienced-or-Senior-_JR2026532561?utm_source=zapply) |
 | **Boeing** | Wire Design & Install Engr (Electrical/Electronic Installation Design) | USA - Saint Charles, MO | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Wire-Design---Install-Engr--Electrical-Electronic-Installation-Design-_JR2026532566?utm_source=zapply) |
@@ -165,6 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Early Career Air Defense Systems Engineer | Huntsville, AL | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Air-Defense-Systems-Engineer_R-00199484?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336073?utm_source=zapply) |
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336042-1?utm_source=zapply) |
+| **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -337,7 +337,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 331 current opportunities from 97 companies**
+**🎯 330 current opportunities from 96 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
