@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-332-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-283-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-98-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-331-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-281-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-97-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -102,7 +102,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | Silicon Material Engineering Project Specialist | Cupertino | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200695952/silicon-material-engineering-project-specialist?utm_source=zapply) |
 | **Smiths Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308?utm_source=zapply) |
 | **Microsoft** | Land Development Easements Manager South Europe | United States | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557136812?utm_source=zapply) |
-| **Aerospace Corporation** | Section Manager – Energy Generation | El Segundo, CA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Section-Manager---Energy-Generation_R017590?utm_source=zapply) |
+| **Microchip Technology** | Engineer I - Product (New Product Introduction) | CA - San Jose | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://microchiphr.wd5.myworkdayjobs.com/External/job/CA---San-Jose---3850-N-First-St/Engineer-I---Product--New-Product-Introduction-_R2437-26-1?utm_source=zapply) |
 | **Boeing** | Guidance, Navigation & Controls Engineer (mid-level or lead)- Millennium Space Systems | USA - El Segundo, CA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Guidance--Navigation---Controls-Engineer--mid-level-or-lead---Millennium-Space-Systems_JR2026515985-5?utm_source=zapply) |
 | **Boeing** | Structural Design Engineer (Experienced or Senior) | Saint Charles, MO | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Structural-Design-Engineer--Experienced-or-Senior-_JR2026532561?utm_source=zapply) |
 | **Boeing** | Wire Design & Install Engr (Electrical/Electronic Installation Design) | USA - Saint Charles, MO | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Wire-Design---Install-Engr--Electrical-Electronic-Installation-Design-_JR2026532566?utm_source=zapply) |
@@ -140,7 +140,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tapestry** | 2027 AI PhD Resident, Grid Planning & Expansion | Mountain View, CA ( | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002?utm_source=zapply) |
 | **Microsoft** | Mechanical Designer - Cryomechanical Systems | Redmond, Washington, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557138934?utm_source=zapply) |
 | **Google** | Business Program Manager, Data Center Operations | United States | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/125139066181034694?utm_source=zapply) |
-| **WSP** | Early Careers Assistant Acoustic Consultant | Arlington, VA, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101334?utm_source=zapply) |
 | **General Atomics** | PC Board Designer | Poway, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5199679&utm_source=zapply) |
 | **Planate Management Group** | Junior Electrical Engineer, EIT | Phoenix, Arizona | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgfv?utm_source=zapply) |
 | **Planate Management Group** | Junior Electrical Engineer, EIT | Annapolis, Maryland | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgf2?utm_source=zapply) |
@@ -165,6 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **CACI** | Junior Opto-Mechanical Engineer | Danbury, CT, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Junior-Opto-Mechanical-Engineer_336042-1?utm_source=zapply) |
 | **Hitachi** | Mechanical Engineer I - IV | (HTA) NCP | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HTA-NCP-Hillsboro-OR/Mechanical-Engineer-I---IV_R0149793?utm_source=zapply) |
 | **NVIDIA** | Research Scientist, Robotics Research -  PhD New College Grad 2027 | US, WA, Seattle | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792?utm_source=zapply) |
+| **Analog Devices** | Designer, PCB Layout Engineering | US, MA, Wilmington | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Designer--PCB-Layout-Engineering_R269963?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -176,9 +176,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
+| **Northrop Grumman** | 2027 Associate Engineer Product Support / Engineer Product Support | 5 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Product-Support---Engineer-Product-Support_R10265366?utm_source=zapply) |
 | **Northrop Grumman** | 2027 Associate Engineer Electrical / Engineer Electrical | 6 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Electrical---Engineer-Electrical_R10265363?utm_source=zapply) |
 | **Northrop Grumman** | 2027 Associate Engineer Aeronautical / Engineer Aeronautical | 6 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Aeronautical---Engineer-Aeronautical_R10265362?utm_source=zapply) |
-| **Northrop Grumman** | 2027 Associate Engineer Electrical / Engineer Electrical | 6 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Electrical---Engineer-Electrical_R10265361?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Associate Engineer - Engineering Rotation Program | Washington - Pullman | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Engineer---Engineering-Rotation-Program_2026-22452-1?utm_source=zapply) |
 | **ByteDance** | ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start | San Jose, California | First seen 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7673667614757374213?utm_source=zapply) |
 | **ByteDance** | ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start | San Jose, California | First seen 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670331401866692917?utm_source=zapply) |
@@ -223,12 +223,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amentum** | Entry Level Radiation Test Engineer | IN-Crane | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/Entry-Level-Radiation-Test-Engineer_R0169716?utm_source=zapply) |
 | **Eaton** | Specialist- Power Electronics | Menomonee Falls, Wisconsin,... | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240394726?utm_source=zapply) |
 | **Apple** | Silicon Validation Engineering Program Manager | Austin | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200695870/silicon-validation-engineering-program-manager?utm_source=zapply) |
-| **NREL** | Postdoctoral Researcher - Power Electronics | Golden, CO | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Power-Electronics_R14606?utm_source=zapply) |
 | **AeroVironment** | Manufacturing Test Engineering Multiple Levels | Albuquerque, NM | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Manufacturing-Test-Engineering-Multiple-Levels_9492?utm_source=zapply) |
 | **AMCA** | Electrical Test Engineer I | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Amca/a7e46b04-2d58-4f6d-8e86-236d25d454a0?utm_source=zapply) |
 | **Tapestry** | 2027 PhD Residency, Utility-Scale Power Electronics | Mountain View, CA ( | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994318002?utm_source=zapply) |
 | **Lockheed Martin** | Systems Integration/Test Engineering Mgr - L5 | Colorado Springs, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478300280?utm_source=zapply) |
 | **Voyager Technologies** | Electrical Integration and Test Engineer I | Pittsburgh, PA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4555390009?utm_source=zapply) |
+| **NREL** | Postdoctoral Researcher - Power Electronics | Golden, CO | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Power-Electronics_R14606?utm_source=zapply) |
 | **Rocket Lab** | Test Engineer I | Middle River, MD | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003?utm_source=zapply) |
 | **Sierra Nevada Corporation** | Test Engineer I | Sparks, NV | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Test-Engineer-I_R0031465?utm_source=zapply) |
 | **Micron Technology** | New College Grad - NAND Custom Test Circuit Design Engineer | San Jose, CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/NAND-Custom-Test-Circuit-Design-Engineer_JR117243?utm_source=zapply) |
@@ -337,7 +337,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 332 current opportunities from 98 companies**
+**🎯 331 current opportunities from 97 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
