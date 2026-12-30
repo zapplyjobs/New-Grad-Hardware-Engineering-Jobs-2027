@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-407-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-405-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
   <img src="https://img.shields.io/badge/Hardware%20Engineer-335-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-107-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-108-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,9 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TTM Technologies** | R18714 Microsection Inspection Prep FN/BN | Forest Grove, OR | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Forest-Grove-OR/R18714-Microsection-Inspection-Prep-FN-BN_R19953?utm_source=zapply) |
-| **Micron Technology** | New College Grad - Dry Etch Process Engineer | Boise, ID - Main Site | 41m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/New-College-Grad---Dry-Etch-Process-Engineer_JR115572?utm_source=zapply) |
-| **Micron Technology** | New College Grad - Diffusion Process Engineer | Boise, ID - ID1 | 41m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/New-College-Grad---Diffusion-Process-Engineer_JR121816?utm_source=zapply) |
+| **Micron Technology** | New College Grad - Dry Etch Process Engineer | Boise, ID - Main Site | 12m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/New-College-Grad---Dry-Etch-Process-Engineer_JR115572?utm_source=zapply) |
+| **Micron Technology** | New College Grad - Diffusion Process Engineer | Boise, ID - ID1 | 12m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/New-College-Grad---Diffusion-Process-Engineer_JR121816?utm_source=zapply) |
 | **Firefly Aerospace** | Vandenberg SFB, California - Firefly Aerospace Engineering/Skilled Labor HIRING Event February... | Cedar Park, TX | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Vandenburg-SFB--California---Firefly-Aerospace-Engineering-Skilled-Labor-HIRING-Event-February-18-19--2027-INVITE-ONLY_JR100634?utm_source=zapply) |
 | **GE Vernova** | Nuclear Thermal Hydraulics Engineer - LOCA & Containment | Wilmington, NC | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Wilmington-NC-USA/LOCA---Containment-Engineer_R5053537-2?utm_source=zapply) |
 | **GlobalFoundries** | MTS Process Engineer - CVD | Essex Junction | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/Principal-Engineer---Process-Engineering-CVD_JR-2605783?utm_source=zapply) |
@@ -106,6 +105,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BAE Systems** | Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus | Broomfield, Colorado | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130634BR/Systems-Engineer-I-Core-Systems-Engineering-5-000-Sign-On-Bonus?utm_source=zapply) |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
 | **Voyager Technologies** | Cable Harness Engineer I | Pittsburgh, PA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552748009?utm_source=zapply) |
+| **Parsons** | Project Manager - Rail and Transit | CA, Los Angeles, R182700 | First seen 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---CA-Los-Angeles/Rail-Systems-Lead---US-West-Region_R182700?utm_source=zapply) |
 | **Parsons** | Junior Digital Signal Processing Engineer - TS/SCI | VA, Herndon, R182652 | First seen 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Digital-Signal-Processing-Engineer---TS-SCI_R182652?utm_source=zapply) |
 | **Parsons** | Low Voltage Power Distribution Electrical Engineer - All Levels | CA, Pasadena, R181587 | First seen 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---CA-Pasadena/Low-Voltage-Power-Distribution-Electrical-Engineer---All-Levels_R181587?utm_source=zapply) |
 | **Impulse Space** | Thermal Engineer | Redondo Beach, California | First seen 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://impulsespace.pinpointhq.com/en/postings/dd53c53a-b4a3-4278-85fe-c057724d10fc?utm_source=zapply) |
@@ -128,7 +128,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | Silicon Material Engineering Project Specialist | Cupertino | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200695952/silicon-material-engineering-project-specialist?utm_source=zapply) |
 | **Smiths Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308?utm_source=zapply) |
 | **Microsoft** | Land Development Easements Manager South Europe | United States | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557136812?utm_source=zapply) |
-| **Curtiss-Wright** | Engineering Test Manager | NC-Shelby | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-NC-Shelby/Engineering-Test-Manager_JR14573?utm_source=zapply) |
 | **GE Healthcare** | Electrical Engineer - Electrical Component | Aurora | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Aurora/Electrical-Engineer---Electrical-Component_R4049062-1?utm_source=zapply) |
 | **Boeing** | Guidance, Navigation & Controls Engineer (mid-level or lead)- Millennium Space Systems | USA - El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Guidance--Navigation---Controls-Engineer--mid-level-or-lead---Millennium-Space-Systems_JR2026515985-5?utm_source=zapply) |
 | **Boeing** | Structural Design Engineer (Experienced or Senior) | Saint Charles, MO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Structural-Design-Engineer--Experienced-or-Senior-_JR2026532561?utm_source=zapply) |
@@ -143,8 +142,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **LLNL** | Administrative Specialist – Materials Engineering Division | Livermore, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017587213?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | North Carolina - Charlotte | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Designer-I_2026-26158?utm_source=zapply) |
 | **Apple** | PCB Designer | San Jose | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200616613/pcb-designer?utm_source=zapply) |
-| **Amentum** | Entry Level Radio Frequency/Electrical Engineer | VA-Dahlgren | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Radio-Frequency-Electrical-Engineer_R0179034-1?utm_source=zapply) |
 | **Barry-Wehmiller** | CAD Designer | Alden, NY | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Alden-NY/CAD-Designer_R022895?utm_source=zapply) |
+| **Amentum** | Entry Level Radio Frequency/Electrical Engineer | VA-Dahlgren | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Radio-Frequency-Electrical-Engineer_R0179034-1?utm_source=zapply) |
 | **GlobalFoundries** | Device Compact Modeling Engineer (2027 New College Graduate) | USA - New York - Malta | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318?utm_source=zapply) |
 | **Carnegie Mellon University** | Research Assistant - College of Engineering - Department of Biomedical Engineering | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Biomedical-Engineering_2025516?utm_source=zapply) |
 | **General Motors** | Electrical Diagnostician | Spring Hill, Tennessee, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/Electrical-Diagnostician_JR-202625870?utm_source=zapply) |
@@ -162,9 +161,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tapestry** | 2027 AI PhD Resident, Grid Planning & Expansion | Mountain View, CA ( | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002?utm_source=zapply) |
 | **Microsoft** | Mechanical Designer - Cryomechanical Systems | Redmond, Washington, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557138934?utm_source=zapply) |
 | **Google** | Business Program Manager, Data Center Operations | United States | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/125139066181034694?utm_source=zapply) |
-| **WSP** | Early Careers Assistant Acoustic Consultant | Arlington, VA, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101334?utm_source=zapply) |
 | **General Atomics** | PC Board Designer | Poway, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5199679&utm_source=zapply) |
 | **Planate Management Group** | Junior Electrical Engineer, EIT | Phoenix, Arizona | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgfv?utm_source=zapply) |
+| **Planate Management Group** | Junior Electrical Engineer, EIT | Annapolis, Maryland | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgf2?utm_source=zapply) |
+| **Planate Management Group** | Junior Electrical Engineer, EIT | Santa Fe, New Mexico | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://planate.hire.trakstar.com/jobs/fk0zgfs?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -176,12 +176,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TTM Technologies** | Lab Associate - Dry Lab - Weekend AM Shift- $2000 Sign N Stay Bonus | Chippewa Falls, WI | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Chippewa-Falls-WI/Lab-Associate---Dry-Lab---Weekend-AM-Shift---2000-Sign-N-Stay-Bonus_R19931?utm_source=zapply) |
 | **ABB** | Power Electronics Associate Scientist | USA, NC, Raleigh | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Raleigh/Power-Electronics-Associate-Scientist_JR00057543?utm_source=zapply) |
 | **LLNL** | Electronics Engineering Technical Associate | Livermore, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017650386?utm_source=zapply) |
-| **Northrop Grumman** | 2027 Associate Engineer Product Support / Engineer Product Support | 5 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Product-Support---Engineer-Product-Support_R10265366?utm_source=zapply) |
 | **Northrop Grumman** | 2027 Associate Engineer Electrical / Engineer Electrical | 6 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Electrical---Engineer-Electrical_R10265363?utm_source=zapply) |
 | **Northrop Grumman** | 2027 Associate Engineer Aeronautical / Engineer Aeronautical | 6 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Aeronautical---Engineer-Aeronautical_R10265362?utm_source=zapply) |
+| **Northrop Grumman** | 2027 Associate Engineer Electrical / Engineer Electrical | 6 Locations | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Electrical---Engineer-Electrical_R10265361?utm_source=zapply) |
 | **Vertiv** | Associate Engineer, Electrical & Electronics Engineering | Lorain, OH, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280400?utm_source=zapply) |
 | **MITRE** | Associate Signal Processing Engineer | Bedford, Massachusetts | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.mitre.org/us/en/job/R117538/Associate-Signal-Processing-Engineer?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Associate Engineer - Engineering Rotation Program | Washington - Pullman | First seen 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Engineer---Engineering-Rotation-Program_2026-22452-1?utm_source=zapply) |
@@ -357,7 +356,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 407 current opportunities from 107 companies**
+**🎯 405 current opportunities from 108 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
