@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CACI** | Junior Naval Architect | Washington, DC, US | 9m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Junior-Naval-Architect_325695?utm_source=zapply) |
-| **Johnson Controls** | Data Center Mech Svc Tech Appr | Cedar Rapids-Iowa-United States... | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Cedar-Rapids-Iowa-United-States-of-America/Data-Center-Mech-Svc-Tech-Appr_WD30288960?utm_source=zapply) |
+| **CACI** | Junior Naval Architect | Washington, DC, US | 14m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Junior-Naval-Architect_325695?utm_source=zapply) |
+| **Johnson Controls** | Data Center Mech Svc Tech Appr | Cedar Rapids-Iowa-United States... | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Cedar-Rapids-Iowa-United-States-of-America/Data-Center-Mech-Svc-Tech-Appr_WD30288960?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | PCBA Mechanical Assembler - Day/ Swing (NVD) | San Jose, CA | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/5vAtuByWXh/PCBA-Mechanical-Assembler-Day-Swing-NVD?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | PCB Final Quality Control (NVD) | San Jose, CA | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/vjAc8GA8kM/PCB-Final-Quality-Control-NVD?utm_source=zapply) |
 | **Acutronic** | Mechanical Designer I | Pittsburgh, PA | First seen 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://theacutroniccompany.applytojob.com/apply/C4B588YB7w/Mechanical-Designer-I?utm_source=zapply) |
@@ -177,7 +177,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **ABB** | Power Electronics Associate Scientist | USA, NC, Raleigh | 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Raleigh/Power-Electronics-Associate-Scientist_JR00057543?utm_source=zapply) |
-| **LLNL** | Electronics Engineering Technical Associate | Livermore, CA | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017650386?utm_source=zapply) |
+| **LLNL** | Electronics Engineering Technical Associate | Livermore, CA | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017650386?utm_source=zapply) |
 | **Vertiv** | Associate Engineer, Electrical & Electronics Engineering | Lorain, OH, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280400?utm_source=zapply) |
 | **MITRE** | Associate Signal Processing Engineer | Bedford, Massachusetts | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.mitre.org/us/en/job/R117538/Associate-Signal-Processing-Engineer?utm_source=zapply) |
 | **Northrop Grumman** | 2027 Associate Engineer Product Support / Engineer Product Support | 5 Locations | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Product-Support---Engineer-Product-Support_R10265366?utm_source=zapply) |
