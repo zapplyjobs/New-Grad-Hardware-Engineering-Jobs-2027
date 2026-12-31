@@ -65,10 +65,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TTM Technologies** | Electronic Test - Nights | Forest Grove, OR | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Forest-Grove-OR/Electronic-Test---Nights_R19965?utm_source=zapply) |
-| **TTM Technologies** | Final Audit (Nights) | Forest Grove, OR | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Forest-Grove-OR/Final-Audit--Nights-_R19967-1?utm_source=zapply) |
-| **Tesla** | Controls Engineer, Model Y | AUSTIN, TX, United States | First seen 30m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289123?utm_source=zapply) |
-| **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 42m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
+| **TTM Technologies** | Electronic Test - Nights | Forest Grove, OR | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Forest-Grove-OR/Electronic-Test---Nights_R19965?utm_source=zapply) |
+| **TTM Technologies** | Final Audit (Nights) | Forest Grove, OR | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Forest-Grove-OR/Final-Audit--Nights-_R19967-1?utm_source=zapply) |
+| **Tesla** | Controls Engineer, Model Y | AUSTIN, TX, United States | First seen 40m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289123?utm_source=zapply) |
+| **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 52m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636570-1?utm_source=zapply) |
 | **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8961928002?gh_jid=8961928002&utm_source=zapply) |
@@ -224,7 +224,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Jabil** | Manufacturing Trainer - Test Engineering | Florence, KY | 13m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Manufacturing-Trainer_J2471587?utm_source=zapply) |
+| **Jabil** | Manufacturing Trainer - Test Engineering | Florence, KY | 24m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Manufacturing-Trainer_J2471587?utm_source=zapply) |
 | **Plexus** | Test Engineer I | Buffalo Grove, IL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Test-Engineer-I_R044930?utm_source=zapply) |
 | **K2 Space** | EMI/EMC Test Engineer | Los Angeles, CA | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5521811008?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Test Engineer | San Jose, CA | First seen 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer?utm_source=zapply) |
