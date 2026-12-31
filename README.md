@@ -65,10 +65,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 29m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
+| **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 34m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
 | **CACI** | Junior Naval Architect | Washington, DC, US | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Junior-Naval-Architect_325695?utm_source=zapply) |
-| **Foxconn Industrial Internet - FII** | Program Manager (NVD) | San Jose, CA | First seen 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/DTrCpouIuV/Program-Manager-NVD?utm_source=zapply) |
+| **Foxconn Industrial Internet - FII** | Program Manager (NVD) | San Jose, CA | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/DTrCpouIuV/Program-Manager-NVD?utm_source=zapply) |
 | **Tesla** | Controls Engineer, Model Y | AUSTIN, TX, United States | First seen 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289123?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636570-1?utm_source=zapply) |
 | **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8961928002?gh_jid=8961928002&utm_source=zapply) |
@@ -223,7 +223,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Jabil** | Manufacturing Trainer - Test Engineering | Florence, KY | 5m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Manufacturing-Trainer_J2471587?utm_source=zapply) |
+| **Jabil** | Manufacturing Trainer - Test Engineering | Florence, KY | 11m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Manufacturing-Trainer_J2471587?utm_source=zapply) |
 | **Plexus** | Test Engineer I | Buffalo Grove, IL | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Test-Engineer-I_R044930?utm_source=zapply) |
 | **K2 Space** | EMI/EMC Test Engineer | Los Angeles, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5521811008?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Test Engineer | San Jose, CA | First seen 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer?utm_source=zapply) |
