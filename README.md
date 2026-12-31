@@ -66,7 +66,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
-| **Foxconn Industrial Internet - FII** | Program Manager (NVD) | San Jose, CA | First seen 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/DTrCpouIuV/Program-Manager-NVD?utm_source=zapply) |
+| **Foxconn Industrial Internet - FII** | Program Manager (NVD) | San Jose, CA | First seen 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/DTrCpouIuV/Program-Manager-NVD?utm_source=zapply) |
 | **Tesla** | Controls Engineer, Model Y | AUSTIN, TX, United States | First seen 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289123?utm_source=zapply) |
 | **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8961928002?gh_jid=8961928002&utm_source=zapply) |
 | **Shield AI** | Engineer I, Mechanical | Dallas, TX, US | 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb?utm_source=zapply) |
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
+| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 32m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
 | **Amentum** | ASIC Verification Engineer | IN-Crane | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/ASIC-Verification-Engineer_R0174501?utm_source=zapply) |
 | **ABB** | Power Electronics Associate Scientist | USA, NC, Raleigh | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Raleigh/Power-Electronics-Associate-Scientist_JR00057543?utm_source=zapply) |
 | **LLNL** | Electronics Engineering Technical Associate | Livermore, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017650386?utm_source=zapply) |
