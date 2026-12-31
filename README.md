@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-356-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-288-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-104-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-361-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-293-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-105-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -68,18 +68,18 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Program Manager (NVD) | San Jose, CA | First seen 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/DTrCpouIuV/Program-Manager-NVD?utm_source=zapply) |
 | **Tesla** | Controls Engineer, Model Y | AUSTIN, TX, United States | First seen 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289123?utm_source=zapply) |
-| **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8961928002?gh_jid=8961928002&utm_source=zapply) |
+| **SpaceX** | Optical Transceiver Engineer - High Speed Links, Satellites (Starlink) | Redmond, WA | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8961928002?gh_jid=8961928002&utm_source=zapply) |
 | **Shield AI** | Engineer I, Mechanical | Dallas, TX, US | 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/e058b36d-43a2-4a80-8df1-5034e40b53bb?utm_source=zapply) |
-| **Foxconn Industrial Internet - FII** | PCBA Mechanical Assembler - Day/ Swing (NVD) | San Jose, CA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/5vAtuByWXh/PCBA-Mechanical-Assembler-Day-Swing-NVD?utm_source=zapply) |
-| **Foxconn Industrial Internet - FII** | PCB Final Quality Control (NVD) | San Jose, CA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/vjAc8GA8kM/PCB-Final-Quality-Control-NVD?utm_source=zapply) |
-| **Acutronic** | Mechanical Designer I | Pittsburgh, PA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://theacutroniccompany.applytojob.com/apply/C4B588YB7w/Mechanical-Designer-I?utm_source=zapply) |
-| **Aerotech, Inc.** | Applications Engineer | Pittsburgh, PA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aerotech.applytojob.com/apply/uJNyIdHK2A/Applications-Engineer?utm_source=zapply) |
-| **Aerotech, Inc.** | Mechanical Engineer I | Pittsburgh, PA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aerotech.applytojob.com/apply/cUTJR9qP9E/Mechanical-Engineer-I?utm_source=zapply) |
-| **MMR Group** | Electrical Turnover Coordinator | St. Francisville, LA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/OWkCUiINxa/Electrical-Turnover-Coordinator?utm_source=zapply) |
-| **MMR Group** | Electrical Turnover Coordinator | Vernon,, TX | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/xulCuZqfnG/Electrical-Turnover-Coordinator?utm_source=zapply) |
-| **MMR Group** | Electrical Turnover Coordinators | Abilene, TX | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/vEcudkQQZv/Electrical-Turnover-Coordinators?utm_source=zapply) |
-| **TRUCKING PEOPLE** | Robotics Pilot – AI Data Collection | San Francisco, CA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://truckingpeople.applytojob.com/apply/6izfq5paIq/Robotics-Pilot-AI-Data-Collection?utm_source=zapply) |
-| **TAP Engineering** | Electrical Engineer I | Columbia, MD | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/EYFJ8hBSp4/Electrical-Engineer-I?utm_source=zapply) |
+| **Foxconn Industrial Internet - FII** | PCBA Mechanical Assembler - Day/ Swing (NVD) | San Jose, CA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/5vAtuByWXh/PCBA-Mechanical-Assembler-Day-Swing-NVD?utm_source=zapply) |
+| **Foxconn Industrial Internet - FII** | PCB Final Quality Control (NVD) | San Jose, CA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/vjAc8GA8kM/PCB-Final-Quality-Control-NVD?utm_source=zapply) |
+| **Acutronic** | Mechanical Designer I | Pittsburgh, PA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://theacutroniccompany.applytojob.com/apply/C4B588YB7w/Mechanical-Designer-I?utm_source=zapply) |
+| **Aerotech, Inc.** | Applications Engineer | Pittsburgh, PA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aerotech.applytojob.com/apply/uJNyIdHK2A/Applications-Engineer?utm_source=zapply) |
+| **Aerotech, Inc.** | Mechanical Engineer I | Pittsburgh, PA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aerotech.applytojob.com/apply/cUTJR9qP9E/Mechanical-Engineer-I?utm_source=zapply) |
+| **MMR Group** | Electrical Turnover Coordinator | St. Francisville, LA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/OWkCUiINxa/Electrical-Turnover-Coordinator?utm_source=zapply) |
+| **MMR Group** | Electrical Turnover Coordinator | Vernon,, TX | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/xulCuZqfnG/Electrical-Turnover-Coordinator?utm_source=zapply) |
+| **MMR Group** | Electrical Turnover Coordinators | Abilene, TX | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/vEcudkQQZv/Electrical-Turnover-Coordinators?utm_source=zapply) |
+| **TRUCKING PEOPLE** | Robotics Pilot – AI Data Collection | San Francisco, CA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://truckingpeople.applytojob.com/apply/6izfq5paIq/Robotics-Pilot-AI-Data-Collection?utm_source=zapply) |
+| **TAP Engineering** | Electrical Engineer I | Columbia, MD | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/EYFJ8hBSp4/Electrical-Engineer-I?utm_source=zapply) |
 | **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
 | **CACI** | Junior Naval Architect | Washington, DC, US | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Junior-Naval-Architect_325695?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636570-1?utm_source=zapply) |
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
+| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
 | **Amentum** | ASIC Verification Engineer | IN-Crane | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/ASIC-Verification-Engineer_R0174501?utm_source=zapply) |
 | **ABB** | Power Electronics Associate Scientist | USA, NC, Raleigh | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Raleigh/Power-Electronics-Associate-Scientist_JR00057543?utm_source=zapply) |
 | **LLNL** | Electronics Engineering Technical Associate | Livermore, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017650386?utm_source=zapply) |
@@ -224,11 +224,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **K2 Space** | EMI/EMC Test Engineer | Los Angeles, CA | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5521811008?utm_source=zapply) |
-| **Foxconn Industrial Internet - FII** | Test Engineer | San Jose, CA | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer?utm_source=zapply) |
-| **ROUSH** | Vehicle Test Engineer I | Livonia, MI | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roush.applytojob.com/apply/5huS5TFkTr/Vehicle-Test-Engineer-I?utm_source=zapply) |
-| **ROUSH** | NVH Test Engineer I | Dearborn, MI | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roush.applytojob.com/apply/ENefclnNku/NVH-Test-Engineer-I?utm_source=zapply) |
-| **ROUSH** | Powertrain Test Engineer I | Dearborn, MI | First seen 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roush.applytojob.com/apply/dCx4ERhgJj/Powertrain-Test-Engineer-I?utm_source=zapply) |
+| **K2 Space** | EMI/EMC Test Engineer | Los Angeles, CA | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5521811008?utm_source=zapply) |
+| **Foxconn Industrial Internet - FII** | Test Engineer | San Jose, CA | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer?utm_source=zapply) |
+| **ROUSH** | Vehicle Test Engineer I | Livonia, MI | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roush.applytojob.com/apply/5huS5TFkTr/Vehicle-Test-Engineer-I?utm_source=zapply) |
+| **ROUSH** | NVH Test Engineer I | Dearborn, MI | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roush.applytojob.com/apply/ENefclnNku/NVH-Test-Engineer-I?utm_source=zapply) |
+| **ROUSH** | Powertrain Test Engineer I | Dearborn, MI | First seen 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roush.applytojob.com/apply/dCx4ERhgJj/Powertrain-Test-Engineer-I?utm_source=zapply) |
 | **Plexus** | Test Engineer I | Buffalo Grove, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Test-Engineer-I_R044930?utm_source=zapply) |
 | **Jabil** | Manufacturing Trainer - Test Engineering | Florence, KY | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Manufacturing-Trainer_J2471587?utm_source=zapply) |
 | **Relativity Space** | Avionics Test Engineer I | Long Beach, California, United... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002&utm_source=zapply) |
@@ -355,7 +355,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 356 current opportunities from 104 companies**
+**🎯 361 current opportunities from 105 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
