@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **SpaceX** | Fluid Systems Engineer, Production (Starship) | Cape Canaveral, FL | 15m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002&utm_source=zapply) |
+| **SpaceX** | Fluid Systems Engineer, Production (Starship) | Cape Canaveral, FL | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002&utm_source=zapply) |
 | **SpaceX** | Hardware Reliability Specialist (Starlink Aviation) | Woodinville, WA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002&utm_source=zapply) |
 | **Beta Technologies** | Systems Engineer, Flight Controls | South Burlington, Vermont,... | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4572670009?utm_source=zapply) |
 | **Voyager Technologies** | GNC Engineer Entry Level | Pittsburgh, PA | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009?utm_source=zapply) |
@@ -178,7 +178,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
 | **Google** | Silicon Digital Design Engineer, PhD, Early Career, 2027 Start | United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/139167400032379590?utm_source=zapply) |
-| **Amentum** | ASIC Verification Engineer | IN-Crane | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/ASIC-Verification-Engineer_R0174501?utm_source=zapply) |
+| **Amentum** | ASIC Verification Engineer | IN-Crane | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/ASIC-Verification-Engineer_R0174501?utm_source=zapply) |
 | **LLNL** | Electronics Engineering Technical Associate | Livermore, CA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017650386?utm_source=zapply) |
 | **ABB** | Power Electronics Associate Scientist | USA, NC, Raleigh | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Raleigh/Power-Electronics-Associate-Scientist_JR00057543?utm_source=zapply) |
 | **Vertiv** | Associate Engineer, Electrical & Electronics Engineering | Lorain, OH, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280400?utm_source=zapply) |
@@ -223,7 +223,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **SpaceX** | Integration & Test Engineer (Composites Test) | Hawthorne, CA | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002&utm_source=zapply) |
+| **SpaceX** | Integration & Test Engineer (Composites Test) | Hawthorne, CA | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002&utm_source=zapply) |
 | **Plexus** | Test Engineer I | Buffalo Grove, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Test-Engineer-I_R044930?utm_source=zapply) |
 | **K2 Space** | EMI/EMC Test Engineer | Los Angeles, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5521811008?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Test Engineer | San Jose, CA | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer?utm_source=zapply) |
