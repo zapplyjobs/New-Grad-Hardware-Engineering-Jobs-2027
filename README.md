@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-372-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-371-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
   <img src="https://img.shields.io/badge/Hardware%20Engineer-301-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-109-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-108-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **NVIDIA** | NPI PCB Material Program Manager | US, CA, Santa Clara | 17m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NPI-PCB-Material-Program-Manager_JR2030634-1?utm_source=zapply) |
+| **NVIDIA** | NPI PCB Material Program Manager | US, CA, Santa Clara | 26m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NPI-PCB-Material-Program-Manager_JR2030634-1?utm_source=zapply) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
 | **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636570-1?utm_source=zapply) |
@@ -82,9 +82,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MMR Group** | Electrical Turnover Coordinators | Abilene, TX | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/vEcudkQQZv/Electrical-Turnover-Coordinators?utm_source=zapply) |
 | **TRUCKING PEOPLE** | Robotics Pilot – AI Data Collection | San Francisco, CA | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://truckingpeople.applytojob.com/apply/6izfq5paIq/Robotics-Pilot-AI-Data-Collection?utm_source=zapply) |
 | **TAP Engineering** | Electrical Engineer I | Columbia, MD | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/EYFJ8hBSp4/Electrical-Engineer-I?utm_source=zapply) |
+| **WSP** | Early Career Plumbing Design Engineer | Atlanta, GA, United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101977?utm_source=zapply) |
 | **General Atomics** | Electrical Inspector (Second Shift) | Poway, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5235595&utm_source=zapply) |
 | **General Atomics** | Electrical Inspector | Poway, California | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5235597&utm_source=zapply) |
-| **WSP** | Early Career Plumbing Design Engineer | Atlanta, GA, United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101977?utm_source=zapply) |
 | **Legrand** | Mechanical Engineer I | Kenosha, WI, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2368?utm_source=zapply) |
 | **Dell Technologies** | Process Development Engineer 1 | Franklin, MA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303934?utm_source=zapply) |
 | **Dell Technologies** | Process Development Engineer 1 | Franklin, MA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303936?utm_source=zapply) |
@@ -224,8 +224,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Jabil** | Manufacturing Trainer - Test Engineering | Florence, KY | 17m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Manufacturing-Trainer_J2471587?utm_source=zapply) |
-| **Plexus** | Test Engineer I | Buffalo Grove, IL | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Test-Engineer-I_R044930?utm_source=zapply) |
+| **Jabil** | Manufacturing Trainer - Test Engineering | Florence, KY | 26m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Manufacturing-Trainer_J2471587?utm_source=zapply) |
+| **Plexus** | Test Engineer I | Buffalo Grove, IL | 36m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Test-Engineer-I_R044930?utm_source=zapply) |
 | **K2 Space** | EMI/EMC Test Engineer | Los Angeles, CA | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5521811008?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Test Engineer | San Jose, CA | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/siGdhKEf34/Test-Engineer?utm_source=zapply) |
 | **ROUSH** | Vehicle Test Engineer I | Livonia, MI | First seen 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://roush.applytojob.com/apply/5huS5TFkTr/Vehicle-Test-Engineer-I?utm_source=zapply) |
@@ -250,7 +250,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Rocket Lab** | Test Engineer I | Middle River, MD | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003?utm_source=zapply) |
 | **Sierra Nevada Corporation** | Test Engineer I | Sparks, NV | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Test-Engineer-I_R0031465?utm_source=zapply) |
 | **Micron Technology** | New College Grad - NAND Custom Test Circuit Design Engineer | San Jose, CA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/NAND-Custom-Test-Circuit-Design-Engineer_JR117243?utm_source=zapply) |
-| **Castelion** | Junior Avionics Test Engineer | Torrance, CA | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/castelioncorporation/jobs/4557418009?utm_source=zapply) |
 | **Rocket Lab** | Avionics Test Engineer I | Long Beach, CA | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8227130003?utm_source=zapply) |
 | **Rocket Lab** | Mechanical Development & Test Engineer I | Long Beach, CA | 2026-10-28 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8053936003?utm_source=zapply) |
 | **Trace3** | User Interface Automated Test Engineer (26-381) | Colorado Springs, CO | 2026-10-20 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/trace3/jobs/8304291?gh_jid=8304291&utm_source=zapply) |
@@ -358,7 +357,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 372 current opportunities from 109 companies**
+**🎯 371 current opportunities from 108 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
