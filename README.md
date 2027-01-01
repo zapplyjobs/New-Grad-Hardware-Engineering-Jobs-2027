@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-332-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-270-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-98-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-333-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-271-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-99-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,8 +65,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
+| **TTM Technologies** | Service Administrator | Farmingdale, NY | 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Service-Administrator_R19954-1?utm_source=zapply) |
 | **TSC** | Computer/Electrical Engineer I | Bloomington, IN | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Bloomington-IN/Computer-Electrical-Engineer-I_JR2956-1?utm_source=zapply) |
-| **Tesla** | Controls Engineer, Model Y, Body in White | Fremont, CA, United States | First seen 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288133?utm_source=zapply) |
+| **Tesla** | Controls Engineer, Model Y, Body in White | Fremont, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288133?utm_source=zapply) |
 | **SpaceX** | Storage Reliability Engineer | Memphis, TN | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9004144002?gh_jid=9004144002&utm_source=zapply) |
 | **SpaceX** | Fluid Systems Engineer, Production (Starship) | Cape Canaveral, FL | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002&utm_source=zapply) |
 | **SpaceX** | Hardware Reliability Specialist (Starlink Aviation) | Woodinville, WA | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002&utm_source=zapply) |
@@ -111,9 +112,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Engineering Planner Stf - E4 | Lexington, KY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478852888?utm_source=zapply) |
 | **Apex Technology** | Avionics Engineer (Early) | Los Angeles | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/apex-technology-inc/ac5eb84a-5305-4bc3-af1e-fc9017aa9e0d?utm_source=zapply) |
 | **Rocket Lab** | Electrical Engineer I | Tempe, AZ | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003?utm_source=zapply) |
+| **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2025536?utm_source=zapply) |
 | **KION Group** | Electrical Installer 2 | Grand Rapids, MI, United States | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Installer-2_JR-0098836-1?utm_source=zapply) |
 | **Micron Technology** | New College Grad: Engineer, Memory Innovation (CMBU) | San Jose, CA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172?utm_source=zapply) |
-| **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2025536?utm_source=zapply) |
 | **Tesla** | Robotics Electrical Engineer, High Speed Electronics, Optimus | Palo Alto, CA, United States | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289993?utm_source=zapply) |
 | **Sigma Defense** | 1454 - RF Electrical Engineer | Huntsville, Alabama | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sigmadefense.workable.com/jobs/DAEA691E19?utm_source=zapply) |
 | **UPS** | Mechatronics Engineering Specialist | BALTIMORE, Maryland | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26043325EXTERNALENGLOBAL/Mechatronics-Engineering-Specialist?utm_source=zapply) |
@@ -164,7 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Google** | Land Development Manager, Data Centers | United States | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/86091834865918662?utm_source=zapply) |
 | **LLNL** | Administrative Specialist – Materials Engineering Division | Livermore, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017587213?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | North Carolina - Charlotte | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Designer-I_2026-26158?utm_source=zapply) |
-| **Hitachi** | Protection & Control CAD Designer | Raleigh, North Carolina, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Protection---Control-CAD-Designer_R0152290?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
+| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 31m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
 | **Google** | Silicon Digital Design Engineer, PhD, Early Career, 2027 Start | United States | First seen 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/139167400032379590?utm_source=zapply) |
 | **Amentum** | ASIC Verification Engineer | IN-Crane | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/ASIC-Verification-Engineer_R0174501?utm_source=zapply) |
 | **ABB** | Power Electronics Associate Scientist | USA, NC, Raleigh | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Raleigh/Power-Electronics-Associate-Scientist_JR00057543?utm_source=zapply) |
@@ -351,7 +351,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 332 current opportunities from 98 companies**
+**🎯 333 current opportunities from 99 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
