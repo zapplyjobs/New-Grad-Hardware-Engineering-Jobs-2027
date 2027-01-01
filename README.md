@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-336-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-271-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-98-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-334-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-269-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-97-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -67,8 +67,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **TSC** | Computer/Electrical Engineer I | Bloomington, IN | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Bloomington-IN/Computer-Electrical-Engineer-I_JR2956-1?utm_source=zapply) |
 | **Tesla** | Controls Engineer, Model Y, Body in White | Fremont, CA, United States | First seen 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288133?utm_source=zapply) |
-| **SpaceX** | Storage Reliability Engineer | Memphis, TN | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9004144002?gh_jid=9004144002&utm_source=zapply) |
-| **SpaceX** | Fluid Systems Engineer, Production (Starship) | Cape Canaveral, FL | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002&utm_source=zapply) |
+| **SpaceX** | Storage Reliability Engineer | Memphis, TN | 8h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9004144002?gh_jid=9004144002&utm_source=zapply) |
+| **SpaceX** | Fluid Systems Engineer, Production (Starship) | Cape Canaveral, FL | 9h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002&utm_source=zapply) |
 | **SpaceX** | Hardware Reliability Specialist (Starlink Aviation) | Woodinville, WA | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002&utm_source=zapply) |
 | **Beta Technologies** | Systems Engineer, Flight Controls | South Burlington, Vermont,... | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4572670009?utm_source=zapply) |
 | **Voyager Technologies** | GNC Engineer Entry Level | Pittsburgh, PA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009?utm_source=zapply) |
@@ -141,7 +141,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ByteDance** | Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start | San Jose, California | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7668484998475663621?utm_source=zapply) |
 | **ByteDance** | XR Camera and Machine Vision Engineer Graduate (PICO) - 2027 Start (PhD) | San Jose, California | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7665402536010680629?utm_source=zapply) |
 | **Bracco** | Supplier Development Engineer I - Bracco Medical Technologies | USA, Eden Prairie, Minnesota, 55344 | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Supplier-Development-Engineer-I---Bracco-Medical-Technologies_JR100557?utm_source=zapply) |
-| **Aerospace Corporation** | Section Manager – Energy Generation | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Section-Manager---Energy-Generation_R017590?utm_source=zapply) |
 | **Firefly Aerospace** | Cedar Park, Texas - Firefly Aerospace Engineering HIRING Event (February 11, 2027 INVITE ONLY) | Cedar Park, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Cedar-Park--Texas---Firefly-Aerospace-Engineering-HIRING-Event--February-11--2027-INVITE-ONLY-_JR100614?utm_source=zapply) |
 | **Firefly Aerospace** | Space Coast, Florida - Firefly Aerospace Engineering/Skilled Labor HIRING Event February 4-5th,... | Cedar Park, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Space-Coast--Florida---Firefly-Aerospace-Engineering-Skilled-Labor-HIRING-Event-February-4-5th--2027-INVITE-ONLY_JR100613?utm_source=zapply) |
 | **Intel** | Silicon Photonics TD Quality and Reliability Engineer | US, New Mexico, Albuquerque | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Silicon-Photonics-TD-Quality-and-Reliability-Engineer_JR0290182?utm_source=zapply) |
@@ -165,6 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GE Healthcare** | Electrical Engineer - Electrical Component | Aurora | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Aurora/Electrical-Engineer---Electrical-Component_R4049062-1?utm_source=zapply) |
 | **Hitachi** | Protection & Control CAD Designer | Raleigh, North Carolina, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Protection---Control-CAD-Designer_R0152290?utm_source=zapply) |
 | **Apple** | PCB Designer | San Jose | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200616613/pcb-designer?utm_source=zapply) |
+| **GlobalFoundries** | Device Compact Modeling Engineer (2027 New College Graduate) | USA - New York - Malta | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 57m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
+| **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
 | **Google** | Silicon Digital Design Engineer, PhD, Early Career, 2027 Start | United States | First seen 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.google.com/about/careers/applications/jobs/results/139167400032379590?utm_source=zapply) |
 | **Amentum** | ASIC Verification Engineer | IN-Crane | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/ASIC-Verification-Engineer_R0174501?utm_source=zapply) |
 | **ABB** | Power Electronics Associate Scientist | USA, NC, Raleigh | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Raleigh/Power-Electronics-Associate-Scientist_JR00057543?utm_source=zapply) |
@@ -239,9 +239,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amentum** | Entry Level Radiation Test Engineer | IN-Crane | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/Entry-Level-Radiation-Test-Engineer_R0169716?utm_source=zapply) |
 | **GE Vernova** | GE Vernova Test Engineer | Greenville | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Greenville/GE-Vernova-Test-Engineer_R5063017-3?utm_source=zapply) |
 | **Apple** | Silicon Validation Engineering Program Manager | Austin | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200695870/silicon-validation-engineering-program-manager?utm_source=zapply) |
+| **NREL** | Postdoctoral Researcher - Power Electronics | Golden, CO | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Power-Electronics_R14606?utm_source=zapply) |
 | **AeroVironment** | Manufacturing Test Engineering Multiple Levels | Albuquerque, NM | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Manufacturing-Test-Engineering-Multiple-Levels_9492?utm_source=zapply) |
 | **GlobalFoundries** | New Product Development Test Engineer (2027 New College Graduate) | USA - Texas - Richardson | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140?utm_source=zapply) |
-| **NREL** | Postdoctoral Researcher - Power Electronics | Golden, CO | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Power-Electronics_R14606?utm_source=zapply) |
 | **SpaceX** | Development Test Engineer (Starshield) | Hawthorne, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002&utm_source=zapply) |
 | **AMCA** | Electrical Test Engineer I | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Amca/a7e46b04-2d58-4f6d-8e86-236d25d454a0?utm_source=zapply) |
 | **Tapestry** | 2027 PhD Residency, Utility-Scale Power Electronics | Mountain View, CA ( | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994318002?utm_source=zapply) |
@@ -353,7 +353,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 336 current opportunities from 98 companies**
+**🎯 334 current opportunities from 97 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
