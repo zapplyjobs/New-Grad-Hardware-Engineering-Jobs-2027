@@ -16,9 +16,9 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-333-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-270-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
-  <img src="https://img.shields.io/badge/Companies-99-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-331-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-268-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Companies-98-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -66,13 +66,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **TSC** | Computer/Electrical Engineer I | Bloomington, IN | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Bloomington-IN/Computer-Electrical-Engineer-I_JR2956-1?utm_source=zapply) |
-| **Tesla** | Controls Engineer, Model Y, Body in White | Fremont, CA, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288133?utm_source=zapply) |
+| **Tesla** | Controls Engineer, Model Y, Body in White | Fremont, CA, United States | First seen 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288133?utm_source=zapply) |
 | **SpaceX** | Storage Reliability Engineer | Memphis, TN | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9004144002?gh_jid=9004144002&utm_source=zapply) |
 | **SpaceX** | Fluid Systems Engineer, Production (Starship) | Cape Canaveral, FL | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002&utm_source=zapply) |
 | **SpaceX** | Hardware Reliability Specialist (Starlink Aviation) | Woodinville, WA | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002&utm_source=zapply) |
 | **Beta Technologies** | Systems Engineer, Flight Controls | South Burlington, Vermont,... | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4572670009?utm_source=zapply) |
 | **Voyager Technologies** | GNC Engineer Entry Level | Pittsburgh, PA | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009?utm_source=zapply) |
-| **TTM Technologies** | Service Administrator | Farmingdale, NY | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Service-Administrator_R19954-1?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636570-1?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636569?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Program Manager (NVD) | San Jose, CA | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/DTrCpouIuV/Program-Manager-NVD?utm_source=zapply) |
@@ -91,9 +90,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MMR Group** | Electrical Turnover Coordinators | Abilene, TX | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/vEcudkQQZv/Electrical-Turnover-Coordinators?utm_source=zapply) |
 | **TRUCKING PEOPLE** | Robotics Pilot – AI Data Collection | San Francisco, CA | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://truckingpeople.applytojob.com/apply/6izfq5paIq/Robotics-Pilot-AI-Data-Collection?utm_source=zapply) |
 | **TAP Engineering** | Electrical Engineer I | Columbia, MD | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/EYFJ8hBSp4/Electrical-Engineer-I?utm_source=zapply) |
+| **CACI** | Junior Naval Architect | Washington, DC, US | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Junior-Naval-Architect_325695?utm_source=zapply) |
 | **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
 | **Symbotic** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807?utm_source=zapply) |
-| **CACI** | Junior Naval Architect | Washington, DC, US | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Junior-Naval-Architect_325695?utm_source=zapply) |
 | **GlobalFoundries** | MTS Process Engineer - CVD | Essex Junction | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/Principal-Engineer---Process-Engineering-CVD_JR-2605783?utm_source=zapply) |
 | **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | USA - California - Santa Clara | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech Weekend Shift | Gloucester,MA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-Weekend-Shift_R2636580?utm_source=zapply) |
@@ -149,7 +148,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Apple** | Silicon Material Engineering Project Specialist | Cupertino | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200695952/silicon-material-engineering-project-specialist?utm_source=zapply) |
 | **Smiths Group** | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308?utm_source=zapply) |
 | **Microsoft** | Land Development Easements Manager South Europe | United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557136812?utm_source=zapply) |
-| **KION Group** | Electrical Installer 2 | Grand Rapids, MI, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Electrical-Installer-2_JR-0091819-1?utm_source=zapply) |
+| **Microchip Technology** | Engineer I - Product (New Product Introduction) | CA - San Jose | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://microchiphr.wd5.myworkdayjobs.com/External/job/CA---San-Jose---3850-N-First-St/Engineer-I---Product--New-Product-Introduction-_R2437-26-1?utm_source=zapply) |
 | **Bracco** | Supplier Development Engineer I - Bracco Medical Technologies | USA, Eden Prairie, Minnesota, 55344 | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Supplier-Development-Engineer-I---Bracco-Medical-Technologies_JR100557?utm_source=zapply) |
 | **Firefly Aerospace** | Cedar Park, Texas - Firefly Aerospace Engineering HIRING Event (February 11, 2027 INVITE ONLY) | Cedar Park, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Cedar-Park--Texas---Firefly-Aerospace-Engineering-HIRING-Event--February-11--2027-INVITE-ONLY-_JR100614?utm_source=zapply) |
 | **Firefly Aerospace** | Space Coast, Florida - Firefly Aerospace Engineering/Skilled Labor HIRING Event February 4-5th,... | Cedar Park, TX | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Space-Coast--Florida---Firefly-Aerospace-Engineering-Skilled-Labor-HIRING-Event-February-4-5th--2027-INVITE-ONLY_JR100613?utm_source=zapply) |
@@ -162,9 +161,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **LLNL** | Administrative Specialist – Materials Engineering Division | Livermore, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/llnl/3743990017587213?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | North Carolina - Charlotte | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Designer-I_2026-26158?utm_source=zapply) |
 | **Hitachi** | Protection & Control CAD Designer | Raleigh, North Carolina, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Protection---Control-CAD-Designer_R0152290?utm_source=zapply) |
-| **Curtiss-Wright** | Engineering Test Manager | NC-Shelby | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site/job/US-NC-Shelby/Engineering-Test-Manager_JR14573?utm_source=zapply) |
 | **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **Boeing** | Guidance, Navigation & Controls Engineer (mid-level or lead)- Millennium Space Systems | USA - El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Guidance--Navigation---Controls-Engineer--mid-level-or-lead---Millennium-Space-Systems_JR2026515985-5?utm_source=zapply) |
+| **Boeing** | Structural Design Engineer (Experienced or Senior) | Saint Charles, MO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Structural-Design-Engineer--Experienced-or-Senior-_JR2026532561?utm_source=zapply) |
+| **Apple** | PCB Designer | San Jose | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200616613/pcb-designer?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -351,7 +351,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 333 current opportunities from 99 companies**
+**🎯 331 current opportunities from 98 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
