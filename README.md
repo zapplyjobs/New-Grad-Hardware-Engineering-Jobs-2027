@@ -16,8 +16,8 @@
 <p align="center">🚀 Hardware, mechanical, electrical, embedded, and physical-product engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware%20Jobs-356-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
-  <img src="https://img.shields.io/badge/Hardware%20Engineer-274-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
+  <img src="https://img.shields.io/badge/Hardware%20Jobs-358-3FB950?style=flat&logo=briefcase" height="30" alt="Hardware Jobs">
+  <img src="https://img.shields.io/badge/Hardware%20Engineer-276-2F81F7?style=flat&logo=briefcase" height="30" alt="Hardware Engineer">
   <img src="https://img.shields.io/badge/Companies-107-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,11 +65,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Systems Engineer (Experienced or Lead) | USA - Huntsville, AL | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Systems-Engineer--Experienced-or-Lead-_JR2026498658-2?utm_source=zapply) |
-| **Boeing** | Systems Engineer (Experienced or Lead) | USA - Colorado Springs, CO | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Systems-Engineer--Experienced-or-Lead-_JR2026498659-2?utm_source=zapply) |
-| **Boeing** | Associate Systems Engineer | USA - Colorado Springs, CO | 47m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Associate-Systems-Engineer_JR2026498654-1?utm_source=zapply) |
+| **Boeing** | Systems Engineer (Experienced or Lead) | USA - Huntsville, AL | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Systems-Engineer--Experienced-or-Lead-_JR2026498658-2?utm_source=zapply) |
+| **Boeing** | Systems Engineer (Experienced or Lead) | USA - Colorado Springs, CO | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Systems-Engineer--Experienced-or-Lead-_JR2026498659-2?utm_source=zapply) |
+| **Boeing** | Associate Systems Engineer | USA - Colorado Springs, CO | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Associate-Systems-Engineer_JR2026498654-1?utm_source=zapply) |
 | **Oshkosh Corporation** | Design Engineer I | New Hudson, Michigan, United States | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Design-Engineer-I_R52678?utm_source=zapply) |
-| **Tesla** | Process Development Engineer, Cell Mixing | AUSTIN, TX, United States | First seen 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287537?utm_source=zapply) |
+| **Tesla** | Process Development Engineer, Cell Mixing | AUSTIN, TX, United States | First seen 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287537?utm_source=zapply) |
 | **Oshkosh Corporation** | Electronics Engineer - Entry Level | New Hudson, Michigan, United States | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Electronics-Engineer---Entry-Level_R52726-1?utm_source=zapply) |
 | **Johnson Controls** | Compressor Design Engineer | New Freedom-Pennsylvania-United... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Compressor-Design-Engineer_WD30286946?utm_source=zapply) |
 | **Tesla** | Controls Engineer, Model Y, Body in White | Fremont, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/288133?utm_source=zapply) |
@@ -80,9 +80,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Hardware Reliability Specialist (Starlink Aviation) | Woodinville, WA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002&utm_source=zapply) |
 | **Beta Technologies** | Systems Engineer, Flight Controls | South Burlington, Vermont,... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4572670009?utm_source=zapply) |
 | **Voyager Technologies** | GNC Engineer Entry Level | Pittsburgh, PA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4568530009?utm_source=zapply) |
+| **Nidec** | Associate Electrical Engineer | North... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMinnesotaMankato-MN/Associate-Electrical-Engineer_R0018749?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636570-1?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech IV | Gloucester,MA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-IV_R2636569?utm_source=zapply) |
-| **Nidec** | Associate Electrical Engineer | North... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMinnesotaMankato-MN/Associate-Electrical-Engineer_R0018749?utm_source=zapply) |
 | **CACI** | Junior Naval Architect | Washington, DC, US | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Junior-Naval-Architect_325695?utm_source=zapply) |
 | **The Toro Company** | Material Handler/Laser Parts Cleaner - American Augers | West Salem, OH | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/West-Salem-OH/Material-Handler-Laser-Parts-Cleaner---American-Augers_JR18219?utm_source=zapply) |
 | **Tesla** | Mechanical Engineer, Serviceability | HAYWARD, CA, United States | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293911?utm_source=zapply) |
@@ -101,10 +101,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **MMR Group** | Electrical Turnover Coordinators | Abilene, TX | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mmrgroup.applytojob.com/apply/vEcudkQQZv/Electrical-Turnover-Coordinators?utm_source=zapply) |
 | **TRUCKING PEOPLE** | Robotics Pilot – AI Data Collection | San Francisco, CA | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://truckingpeople.applytojob.com/apply/6izfq5paIq/Robotics-Pilot-AI-Data-Collection?utm_source=zapply) |
 | **TAP Engineering** | Electrical Engineer I | Columbia, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/EYFJ8hBSp4/Electrical-Engineer-I?utm_source=zapply) |
+| **Generac** | Controls Engineer I | CO Fort Collins | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/USA---CO-Fort-Collins/Controls-Engineer-I_JR18656?utm_source=zapply) |
 | **Applied Materials** | Engineering Tech Weekend Shift | Gloucester,MA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/Engineering-Tech-Weekend-Shift_R2636580?utm_source=zapply) |
 | **GlobalFoundries** | MTS Process Engineer - CVD | Essex Junction | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/Principal-Engineer---Process-Engineering-CVD_JR-2605783?utm_source=zapply) |
 | **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | USA - California - Santa Clara | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077?utm_source=zapply) |
-| **Generac** | Controls Engineer I | CO Fort Collins | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://generac.wd5.myworkdayjobs.com/External/job/USA---CO-Fort-Collins/Controls-Engineer-I_JR18656?utm_source=zapply) |
 | **General Atomics** | Electrical Inspector (Second Shift) | Poway, California | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5235595&utm_source=zapply) |
 | **General Atomics** | Electrical Inspector | Poway, California | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5235597&utm_source=zapply) |
 | **WSP** | Early Career Plumbing Design Engineer | Atlanta, GA, United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101977?utm_source=zapply) |
@@ -127,10 +127,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering - E2 | Sunnyvale, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478366751?utm_source=zapply) |
 | **Lockheed Martin** | Guidance/Navigation/Control Engineering Stf - E4 | Sunnyvale, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996476349361?utm_source=zapply) |
 | **Lockheed Martin** | Flight Test Control Engineer - Early Career | Fort Worth, TX | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477448895?utm_source=zapply) |
-| **Albertsons** | Personnel Coordinator Bookkeeper | The Dalles, OR, United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807241?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Designer I | Michigan Plymouth | First seen 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Michigan---Plymouth/Designer-I_2026-23425?utm_source=zapply) |
 | **JLL** | Specialist, Data Center Operations | Colorado City, TX | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Colorado-City-TX/Specialist--Data-Center-Operations_REQ556835?utm_source=zapply) |
 | **BAE Systems** | Entry Level Systems Engineer | San Diego, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129336BR/Entry-Level-Systems-Engineer?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Milpitas, California, United... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219282?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | All, Louisiana, United States... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-Louisiana-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219284?utm_source=zapply) |
+| **HPE** | HPE Labs - Post-doc: Architecture, algorithms, and system design for ReRAM/CMOS hardware... | Ft. Collins, Colorado, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/HPE-Labs---Post-doc--Architecture--algorithms--and-system-design-for-ReRAM-CMOS-hardware-accelerators_1219285?utm_source=zapply) |
 | **MITRE** | Associate RF Systems Engineer | Bedford, Massachusetts | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.mitre.org/us/en/job/R118250/Associate-RF-Systems-Engineer?utm_source=zapply) |
 | **BAE Systems** | Systems Engineer I – Core Systems Engineering - $5,000 Sign On Bonus | Broomfield, Colorado | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130634BR/Systems-Engineer-I-Core-Systems-Engineering-5-000-Sign-On-Bonus?utm_source=zapply) |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA, US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=zapply) |
@@ -163,8 +165,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **University of Texas at Austin** | Accounts Payable & Travel Coordinator, Biomedical Engineering in Cockrell School of Engineering | UT MAIN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/UT-MAIN-CAMPUS/Accounts-Payable---Travel-Coordinator--Biomedical-Engineering-in-Cockrell-School-of-Engineering_R_00050606?utm_source=zapply) |
 | **Radiance Technologies** | Junior Model-Based Systems Engineer | Beavercreek, OH | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Beavercreek-OH/Junior-Model-Based-Systems-Engineer_HR102463?utm_source=zapply) |
 | **GE Healthcare** | Electrical Engineer - Electrical Component | Aurora | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Aurora/Electrical-Engineer---Electrical-Component_R4049062-1?utm_source=zapply) |
-| **Intel** | Intel Contract Employee - Intel Foundry Module Development Engineer – Fab 25 | US, Oregon, Hillsboro | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Contract-Employee---Intel-Foundry-Module-Development-Engineer---Fab-25_JR0290397?utm_source=zapply) |
-| **Hitachi** | Protection & Control CAD Designer | Raleigh, North Carolina, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Protection---Control-CAD-Designer_R0152290?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Associate Test Engineer, Cell Engineering | Sparks, NV, United States | First seen 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287810?utm_source=zapply) |
+| **Tesla** | Associate Test Engineer, Cell Engineering | Sparks, NV, United States | First seen 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287810?utm_source=zapply) |
 | **Thornton Tomasetti** | Associate Structural Engineer | San Francisco, CA, USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/San-Francisco-CA-USA/Associate-Structural-Engineer_R7570-1?utm_source=zapply) |
 | **Boeing** | Structural Analysis Engineer - Entry Level / Associate | Berkeley, MO | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Structural-Analysis-Engineer---Entry-Level---Associate_JR2026513719?utm_source=zapply) |
 | **Tesla** | Associate Controls Engineer, Automation Development | Brooklyn Park, MN, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287950?utm_source=zapply) |
@@ -368,7 +368,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 356 current opportunities from 107 companies**
+**🎯 358 current opportunities from 107 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
