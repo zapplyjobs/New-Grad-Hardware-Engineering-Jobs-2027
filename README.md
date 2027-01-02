@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Systems Engineer (Experienced or Lead) | Hazelwood, MO | 16m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Systems-Engineer--Experienced-or-Lead-_JR2025489672?utm_source=zapply) |
+| **Boeing** | Systems Engineer (Experienced or Lead) | Hazelwood, MO | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Systems-Engineer--Experienced-or-Lead-_JR2025489672?utm_source=zapply) |
 | **Tesla** | Process Development Engineer, Cell Mixing | AUSTIN, TX, United States | First seen 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287537?utm_source=zapply) |
 | **Boeing** | Systems Engineer (Experienced or Lead) | USA - Huntsville, AL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Systems-Engineer--Experienced-or-Lead-_JR2026498658-2?utm_source=zapply) |
 | **Boeing** | Systems Engineer (Experienced or Lead) | USA - Colorado Springs, CO | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Systems-Engineer--Experienced-or-Lead-_JR2026498659-2?utm_source=zapply) |
