@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Oshkosh Corporation** | Design Engineer I | New Hudson, Michigan, United States | 20m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Design-Engineer-I_R52678?utm_source=zapply) |
+| **Oshkosh Corporation** | Design Engineer I | New Hudson, Michigan, United States | 25m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Design-Engineer-I_R52678?utm_source=zapply) |
 | **Boeing** | Systems Engineer (Experienced or Lead) | USA - Huntsville, AL | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Systems-Engineer--Experienced-or-Lead-_JR2026498658-2?utm_source=zapply) |
 | **Boeing** | Systems Engineer (Experienced or Lead) | USA - Colorado Springs, CO | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Systems-Engineer--Experienced-or-Lead-_JR2026498659-2?utm_source=zapply) |
 | **Boeing** | Associate Systems Engineer | USA - Colorado Springs, CO | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Associate-Systems-Engineer_JR2026498654-1?utm_source=zapply) |
